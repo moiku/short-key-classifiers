@@ -1,0 +1,14 @@
+M  16 kmnist own 0         D/D0 0.577 bits 3.06 (b(M) 2.29) error 40.00 | measured D/D0 0.599 error 42.43 | ratio D 0.96 error 0.94, with b(M) 1.11
+M  16 kmnist pca 0         D/D0 0.790 bits 2.63 (b(M) 2.29) error 62.57 | measured D/D0 0.791 error 62.98 | ratio D 1.00 error 0.99, with b(M) 1.03
+M  16 kmnist pca_rot 1     D/D0 0.682 bits 2.61 (b(M) 2.29) error 45.47 | measured D/D0 0.681 error 47.51 | ratio D 1.00 error 0.96, with b(M) 1.02
+M  93 kmnist own 0         D/D0 0.353 bits 5.93 (b(M) 4.55) error 28.20 | measured D/D0 0.391 error 29.67 | ratio D 0.90 error 0.95, with b(M) 1.09
+M  93 kmnist pca 0         D/D0 0.631 bits 5.12 (b(M) 4.55) error 47.25 | measured D/D0 0.638 error 49.27 | ratio D 0.99 error 0.96, with b(M) 1.02
+M  93 kmnist pca_rot 1     D/D0 0.455 bits 5.62 (b(M) 4.55) error 31.40 | measured D/D0 0.479 error 33.27 | ratio D 0.95 error 0.94, with b(M) 1.05
+M  93 kmnist pca_unit 0    D/D0 0.711 bits 4.79 (b(M) 4.55) error 55.55 | measured D/D0 0.716 error 57.67 | ratio D 0.99 error 0.96, with b(M) 0.98
+M  93 kmnist pca_unit_tuned 0 D/D0 0.599 bits 5.07 (b(M) 4.55) error 45.31 | measured D/D0 0.598 error 45.99 | ratio D 1.00 error 0.99, with b(M) 1.04
+M 256 kmnist own 0         D/D0 0.266 bits 7.55 (b(M) 5.91) error 25.18 | measured D/D0 0.308 error 26.42 | ratio D 0.86 error 0.95, with b(M) 1.07
+M 256 kmnist pca 0         D/D0 0.550 bits 6.57 (b(M) 5.91) error 40.55 | measured D/D0 0.557 error 42.26 | ratio D 0.99 error 0.96, with b(M) 1.03
+M 256 kmnist pca_rot 1     D/D0 0.366 bits 7.24 (b(M) 5.91) error 27.96 | measured D/D0 0.387 error 29.22 | ratio D 0.95 error 0.96, with b(M) 1.05
+D: ratio 0.86-1.00, rms log ratio 0.060, within 0.8-1.25 11/11
+error: ratio 0.94-0.99, rms log ratio 0.043, within 0.8-1.25 11/11
+error with b(M): ratio 0.98-1.11, rms log ratio 0.054, within 0.8-1.25 11/11

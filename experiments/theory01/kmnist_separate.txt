@@ -1,0 +1,2 @@
+kmnist own 0 separate error 71.16 se 1.33 D/D0 1.960
+kmnist pca 0 separate error 54.89 se 0.57 D/D0 1.011

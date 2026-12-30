@@ -1,0 +1,156 @@
+search mnist 93 1 150000 0.19327 7.250 median 0.21154 second 0.19785
+search mnist 93 4 150000 0.20070 6.870 median 0.22662 second 0.20118
+search mnist 93 3 150000 0.18064 6.870 median 0.19789 second 0.18363
+search mnist 93 5 150000 0.18567 7.010 median 0.21190 second 0.19326
+search mnist 93 0 150000 0.18157 6.500 median 0.21297 second 0.18880
+search mnist 93 2 150000 0.20123 7.390 median 0.22087 second 0.20248
+search fashion 93 2 150000 0.24436 23.990 median 0.27538 second 0.25349
+search fashion 93 3 150000 0.23222 23.890 median 0.25441 second 0.23680
+search fashion 93 0 150000 0.24031 30.360 median 0.26592 second 0.24206
+search fashion 93 1 150000 0.24910 24.140 median 0.28181 second 0.25606
+search fashion 93 4 150000 0.25318 24.800 median 0.27531 second 0.25608
+search fashion 93 5 150000 0.25762 24.130 median 0.29230 second 0.25892
+theory fashion 16 0 0 0.39346 extrapolated 0.0137
+theory mnist 16 0 0 0.35888 extrapolated 0.0057
+theory mnist 93 0 0 0.15420 extrapolated 0.0100
+theory fashion 93 0 0 0.21948 extrapolated 0.0089
+theory fashion 256 0 0 0.15438 extrapolated 0.0111
+theory mnist 16 1 0 0.38558 extrapolated 0.0029
+theory mnist 256 1 0 0.10617 extrapolated 0.0000
+theory mnist 93 1 0 0.15699 extrapolated 0.0385
+theory mnist 256 0 0 0.09604 extrapolated 0.0029
+theory fashion 16 1 0 0.44480 extrapolated 0.0029
+theory mnist 16 2 0 0.37220 extrapolated 0.0065
+theory fashion 256 1 0 0.15278 extrapolated 0.0028
+theory fashion 93 1 0 0.21841 extrapolated 0.0684
+theory mnist 93 2 0 0.16533 extrapolated 0.0002
+theory mnist 256 2 0 0.10151 extrapolated 0.0028
+theory fashion 93 2 0 0.21584 extrapolated 0.0666
+theory fashion 16 2 0 0.39959 extrapolated 0.0061
+theory fashion 256 2 0 0.15921 extrapolated 0.0312
+theory mnist 93 3 0 0.14554 extrapolated 0.0100
+theory mnist 16 3 0 0.35471 extrapolated 0.0026
+search mnist 256 0 50000 0.13327 5.670 median 0.15786 second 0.13914
+theory mnist 256 3 0 0.09850 extrapolated 0.0001
+search fashion 256 0 50000 0.18561 22.780 median 0.21799 second 0.18879
+theory fashion 256 3 0 0.14149 extrapolated 0.0319
+theory fashion 16 3 0 0.46953 extrapolated 0.0078
+search mnist 256 1 50000 0.14547 5.920 median 0.16964 second 0.15511
+theory mnist 16 4 0 0.37566 extrapolated 0.0236
+search fashion 256 1 50000 0.18701 23.140 median 0.21682 second 0.19506
+theory mnist 93 4 0 0.16236 extrapolated 0.0087
+theory fashion 93 3 0 0.20842 extrapolated 0.0094
+theory fashion 16 4 0 0.43076 extrapolated 0.0319
+theory mnist 256 4 0 0.09551 extrapolated 0.0035
+search mnist 256 2 50000 0.14425 6.400 median 0.15859 second 0.14466
+theory fashion 93 4 0 0.21489 extrapolated 0.0271
+search fashion 256 2 50000 0.18757 22.600 median 0.22957 second 0.19415
+theory mnist 16 5 0 0.39752 extrapolated 0.0092
+theory mnist 93 5 0 0.15520 extrapolated 0.0090
+theory mnist 256 5 0 0.10170 extrapolated 0.0032
+theory fashion 256 4 0 0.14158 extrapolated 0.0360
+theory fashion 16 5 0 0.51747 extrapolated 0.0000
+search mnist 256 3 50000 0.12485 5.510 median 0.15300 second 0.12713
+search mnist 16 0 5000 0.40410 12.460 median 0.43786 second 0.40972
+theory fashion 256 5 0 0.14770 extrapolated 0.0246
+search mnist 93 0 5000 0.19301 7.150 median 0.23622 second 0.20526
+theory fashion 93 5 0 0.22776 extrapolated 0.0241
+search mnist 16 0 15000 0.40446 14.410 median 0.42628 second 0.40549
+search mnist 256 0 5000 0.14757 6.110 median 0.16944 second 0.15152
+search mnist 16 0 50000 0.40062 12.420 median 0.42115 second 0.41282
+search fashion 256 3 50000 0.17580 23.040 median 0.21504 second 0.17969
+search mnist 93 0 15000 0.19266 7.190 median 0.21712 second 0.19507
+search fashion 16 0 5000 0.41141 38.310 median 0.43003 second 0.41342
+search fashion 93 0 5000 0.24612 30.210 median 0.28959 second 0.25747
+search mnist 256 0 15000 0.13584 5.860 median 0.16724 second 0.13825
+search fashion 16 0 15000 0.40813 41.140 median 0.42553 second 0.41196
+search fashion 256 0 5000 0.20183 24.850 median 0.22968 second 0.20649
+search fashion 93 0 15000 0.24524 31.880 median 0.27737 second 0.24630
+search mnist 256 4 50000 0.14363 5.630 median 0.16244 second 0.14705
+search mnist 16 1 5000 0.44086 14.020 median 0.45564 second 0.44326
+search fashion 16 0 50000 0.40881 41.050 median 0.41899 second 0.40882
+search mnist 93 0 50000 0.18033 6.570 median 0.21714 second 0.18904
+search mnist 93 1 5000 0.20077 6.860 median 0.24299 second 0.21418
+search fashion 256 0 15000 0.18852 23.420 median 0.22931 second 0.19733
+search fashion 256 4 50000 0.15651 21.480 median 0.20678 second 0.17247
+search mnist 16 1 15000 0.42562 14.740 median 0.46287 second 0.43268
+search mnist 93 1 15000 0.19114 7.150 median 0.22450 second 0.20106
+search mnist 256 1 5000 0.15547 6.060 median 0.19960 second 0.16353
+search fashion 16 1 5000 0.47786 38.150 median 0.49260 second 0.48058
+search mnist 16 1 50000 0.42139 13.480 median 0.46230 second 0.43530
+search fashion 93 1 5000 0.25300 24.650 median 0.29917 second 0.26884
+search fashion 93 0 50000 0.24610 24.390 median 0.26536 second 0.24651
+search fashion 16 1 15000 0.46711 42.040 median 0.48855 second 0.46743
+search mnist 256 5 50000 0.14625 6.130 median 0.16478 second 0.14707
+search mnist 256 1 15000 0.14820 6.130 median 0.18194 second 0.15300
+search fashion 256 1 5000 0.19018 23.080 median 0.23804 second 0.20067
+search fashion 93 1 15000 0.24239 24.630 median 0.28713 second 0.25326
+search mnist 16 2 5000 0.42216 12.930 median 0.44830 second 0.43137
+search mnist 93 2 5000 0.22550 8.060 median 0.23903 second 0.22635
+search fashion 16 1 50000 0.46631 37.350 median 0.48126 second 0.46642
+search mnist 16 2 15000 0.41879 13.860 median 0.43394 second 0.42066
+search mnist 93 1 50000 0.19102 6.830 median 0.21558 second 0.20482
+search mnist 256 2 5000 0.15068 6.060 median 0.18315 second 0.15607
+search fashion 256 5 50000 0.18154 23.180 median 0.20891 second 0.18985
+search mnist 93 2 15000 0.20493 7.350 median 0.23612 second 0.20916
+search fashion 16 2 5000 0.43236 41.920 median 0.46530 second 0.45492
+search fashion 256 1 15000 0.18794 22.920 median 0.23075 second 0.19299
+search mnist 16 2 50000 0.41547 13.380 median 0.43866 second 0.41683
+search fashion 93 2 5000 0.26714 25.470 median 0.28988 second 0.27226
+search fashion 16 2 15000 0.43914 49.950 median 0.46018 second 0.44314
+search fashion 256 2 5000 0.20755 23.730 median 0.24631 second 0.20932
+search mnist 256 2 15000 0.14988 6.260 median 0.17606 second 0.15559
+search fashion 93 2 15000 0.25730 25.460 median 0.27806 second 0.26455
+search mnist 16 3 5000 0.41656 13.900 median 0.44743 second 0.42742
+search fashion 16 2 50000 0.43897 46.160 median 0.45097 second 0.43975
+search mnist 93 3 5000 0.17311 6.070 median 0.21888 second 0.19406
+search fashion 93 1 50000 0.25119 24.010 median 0.27683 second 0.25591
+search mnist 16 3 15000 0.41782 14.220 median 0.44008 second 0.42073
+search mnist 256 3 5000 0.13781 6.480 median 0.16998 second 0.14244
+search mnist 93 3 15000 0.17674 6.540 median 0.20840 second 0.18325
+search fashion 256 2 15000 0.19699 22.850 median 0.22929 second 0.20169
+search mnist 16 3 50000 0.39220 13.310 median 0.42387 second 0.39455
+search fashion 16 3 5000 0.48594 54.880 median 0.50889 second 0.49728
+search mnist 93 2 50000 0.20289 7.340 median 0.23739 second 0.20374
+search fashion 93 3 5000 0.25297 25.370 median 0.27496 second 0.25372
+search fashion 16 3 15000 0.48661 50.970 median 0.50412 second 0.49130
+search mnist 256 3 15000 0.13712 5.860 median 0.17412 second 0.13721
+search fashion 256 3 5000 0.19295 22.970 median 0.22021 second 0.19308
+search fashion 93 3 15000 0.24344 24.220 median 0.27980 second 0.25178
+search mnist 16 4 5000 0.41852 13.780 median 0.43517 second 0.42084
+search mnist 93 4 5000 0.20945 7.000 median 0.23553 second 0.21751
+search fashion 16 3 50000 0.48674 49.640 median 0.49943 second 0.49246
+search fashion 93 2 50000 0.25678 27.280 median 0.27854 second 0.26148
+search mnist 16 4 15000 0.40638 13.610 median 0.43310 second 0.40987
+search mnist 93 4 15000 0.21637 7.160 median 0.23674 second 0.21821
+search mnist 256 4 5000 0.15519 6.520 median 0.16709 second 0.15531
+search mnist 93 3 50000 0.17804 6.610 median 0.20513 second 0.18756
+search fashion 256 3 15000 0.18440 23.170 median 0.21305 second 0.19697
+search mnist 16 4 50000 0.40797 13.900 median 0.43070 second 0.41422
+search fashion 16 4 5000 0.46390 37.850 median 0.48011 second 0.46484
+search fashion 93 4 5000 0.25956 24.750 median 0.29871 second 0.27315
+search fashion 16 4 15000 0.45226 39.020 median 0.47286 second 0.45299
+search mnist 256 4 15000 0.13797 6.170 median 0.17475 second 0.14637
+search fashion 93 4 15000 0.25506 23.670 median 0.28632 second 0.25725
+search fashion 256 4 5000 0.18587 22.650 median 0.21466 second 0.19081
+search mnist 16 5 5000 0.41794 13.420 median 0.44352 second 0.42964
+search fashion 16 4 50000 0.45397 50.060 median 0.47233 second 0.45961
+search mnist 93 5 5000 0.20007 7.260 median 0.22593 second 0.20519
+search fashion 93 3 50000 0.24523 25.490 median 0.27552 second 0.25228
+search mnist 16 5 15000 0.42016 16.540 median 0.45165 second 0.42794
+search mnist 256 5 5000 0.14567 5.860 median 0.18633 second 0.16229
+search mnist 93 5 15000 0.19242 6.660 median 0.21131 second 0.20142
+search fashion 256 4 15000 0.17990 22.650 median 0.20896 second 0.18619
+search mnist 16 5 50000 0.41674 15.640 median 0.43844 second 0.42512
+search mnist 93 4 50000 0.20303 7.030 median 0.23229 second 0.20459
+search fashion 16 5 5000 0.53017 50.510 median 0.55087 second 0.53476
+search fashion 93 5 5000 0.26414 27.590 median 0.30997 second 0.27122
+search mnist 256 5 15000 0.14429 6.110 median 0.17991 second 0.14989
+search fashion 16 5 15000 0.52536 45.250 median 0.54109 second 0.53043
+search fashion 93 5 15000 0.25440 25.290 median 0.30128 second 0.26900
+search fashion 256 5 5000 0.18944 23.580 median 0.23928 second 0.19485
+search fashion 16 5 50000 0.52691 46.470 median 0.53760 second 0.52834
+search fashion 93 4 50000 0.25583 24.190 median 0.28422 second 0.25655
+search fashion 256 5 15000 0.18469 22.770 median 0.21423 second 0.18610
+search mnist 93 5 50000 0.19718 7.000 median 0.21419 second 0.19887
+search fashion 93 5 50000 0.26494 25.720 median 0.29058 second 0.27013

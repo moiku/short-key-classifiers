@@ -1,0 +1,8 @@
+fashion own_tuned 0 M 93 D/D0 0.1911 sd 0.0180 log scale -0.16 extrapolated part of D/D0 0.0837 last entropy 2.39
+fashion pca_tuned 0 M 93 D/D0 0.4740 sd 0.0236 log scale -0.75 extrapolated part of D/D0 0.5031 last entropy 4.78
+fashion pca_unit_tuned 0 M 93 D/D0 0.4616 sd 0.0148 log scale -0.66 extrapolated part of D/D0 0.5371 last entropy 4.67
+fashion unit_rot_tuned 1 M 93 D/D0 0.4580 sd 0.0102 log scale -0.85 extrapolated part of D/D0 0.0154 last entropy 1.38
+mnist own_tuned 0 M 93 D/D0 0.1248 sd 0.0045 log scale 0.12 extrapolated part of D/D0 0.0446 last entropy 1.97
+mnist pca_tuned 0 M 93 D/D0 0.5754 sd 0.0339 log scale -0.68 extrapolated part of D/D0 0.0367 last entropy 2.55
+mnist pca_unit_tuned 0 M 93 D/D0 0.5583 sd 0.0399 log scale -0.66 extrapolated part of D/D0 0.1059 last entropy 3.70
+mnist unit_rot_tuned 1 M 93 D/D0 0.6164 sd 0.0110 log scale -0.95 extrapolated part of D/D0 0.0083 last entropy 1.08

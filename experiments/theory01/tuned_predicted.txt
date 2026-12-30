@@ -1,0 +1,8 @@
+fashion own_tuned 0 predicted error 24.30 D/D0 0.253 over 0.06 rms correlation of columns 0.32
+fashion pca_tuned 0 predicted error 46.45 D/D0 0.456 over 0.03 rms correlation of columns 0.02
+fashion pca_unit_tuned 0 predicted error 42.68 D/D0 0.473 over 0.09 rms correlation of columns 0.02
+fashion unit_rot_tuned 1 predicted error 42.34 D/D0 0.529 over 0.04 rms correlation of columns 0.02
+mnist own_tuned 0 predicted error 6.55 D/D0 0.196 over 0.07 rms correlation of columns 0.30
+mnist pca_tuned 0 predicted error 38.72 D/D0 0.628 over 0.03 rms correlation of columns 0.02
+mnist pca_unit_tuned 0 predicted error 38.20 D/D0 0.613 over 0.06 rms correlation of columns 0.02
+mnist unit_rot_tuned 1 predicted error 38.43 D/D0 0.657 over 0.03 rms correlation of columns 0.02

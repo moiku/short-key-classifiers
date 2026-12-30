@@ -1,0 +1,4 @@
+fashion own 0: equal D/D0 0.2887 error 25.6 | chosen 0.2632 24.5 | shuffled 0.3476 28.4 | over 0.07 mean b 4.71 | columns with m=1..10: [6, 6, 5, 2, 2, 4, 2, 7, 3, 20] | 149s
+fashion pca 0: equal D/D0 0.5077 error 49.1 | chosen 0.3846 34.3 | shuffled 0.5585 54.7 | over 0.08 mean b 4.65 | columns with m=1..10: [2, 4, 5, 10, 2, 4, 6, 4, 1, 19] | 215s
+mnist own 0: equal D/D0 0.2587 error 8.2 | chosen 0.2497 7.9 | shuffled 0.2941 9.1 | over 0.06 mean b 4.64 | columns with m=1..10: [2, 4, 4, 7, 4, 5, 11, 0, 5, 15] | 103s
+mnist pca 0: equal D/D0 0.6445 error 40.2 | chosen 0.5451 28.5 | shuffled 0.6875 46.4 | over 0.07 mean b 4.65 | columns with m=1..10: [1, 6, 6, 7, 4, 5, 3, 2, 4, 19] | 187s

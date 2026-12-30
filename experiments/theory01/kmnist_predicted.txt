@@ -1,0 +1,11 @@
+M  16 kmnist own 0         D/D0 0.577 bits 3.06 (b(M) 2.29) error 40.00
+M  16 kmnist pca 0         D/D0 0.790 bits 2.63 (b(M) 2.29) error 62.57
+M  16 kmnist pca_rot 1     D/D0 0.682 bits 2.61 (b(M) 2.29) error 45.47
+M  93 kmnist own 0         D/D0 0.353 bits 5.93 (b(M) 4.55) error 28.20
+M  93 kmnist pca 0         D/D0 0.631 bits 5.12 (b(M) 4.55) error 47.25
+M  93 kmnist pca_rot 1     D/D0 0.455 bits 5.62 (b(M) 4.55) error 31.40
+M  93 kmnist pca_unit 0    D/D0 0.711 bits 4.79 (b(M) 4.55) error 55.55
+M  93 kmnist pca_unit_tuned 0 D/D0 0.599 bits 5.07 (b(M) 4.55) error 45.31
+M 256 kmnist own 0         D/D0 0.266 bits 7.55 (b(M) 5.91) error 25.18
+M 256 kmnist pca 0         D/D0 0.550 bits 6.57 (b(M) 5.91) error 40.55
+M 256 kmnist pca_rot 1     D/D0 0.366 bits 7.24 (b(M) 5.91) error 27.96

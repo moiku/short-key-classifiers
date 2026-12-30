@@ -1,0 +1,6 @@
+fashion own 0 M 24 teacher 18.83 measured error 35.84 se 1.83 D/D0 0.394 cross-entropy 29.31 se 0.36
+fashion pca 0 M 24 teacher 17.18 measured error 60.54 se 2.30 D/D0 0.644 cross-entropy 46.79 se 1.13
+fashion pca_rot 1 M 24 teacher 17.18 measured error 30.21 se 0.89 D/D0 0.400 cross-entropy 26.42 se 0.25
+mnist own 0 M 24 teacher 3.83 measured error 12.03 se 0.29 D/D0 0.364 cross-entropy 11.63 se 0.23
+mnist pca 0 M 24 teacher 9.60 measured error 52.86 se 1.05 D/D0 0.739 cross-entropy 45.89 se 0.93
+mnist pca_rot 1 M 24 teacher 9.61 measured error 29.11 se 0.58 D/D0 0.592 cross-entropy 27.06 se 0.40

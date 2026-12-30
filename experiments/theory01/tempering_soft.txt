@@ -1,0 +1,80 @@
+# fashion own 0 M 16 table 0 b1 300 rungs 244 swaps 0.71 smallest eigenvalue of the soft part -5.5e-10
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+354 | 0.3337  0.3351 0.3351 | 0.4909  0.4960 0.4953 | 1.409  1.440 1.434
+476 | 0.3686  0.3716 0.3715 | 0.4535  0.4628 0.4620 | 1.023  1.098 1.090
+640 | 0.3878  0.3920 0.3916 | 0.4300  0.4423 0.4404 | 0.684  0.815 0.790
+RESULT fashion own 0 M 16 table 0 b1 300 | largest F/D0 sampling 0.4136 0.4122 coldest entropy 0.07 0.10 | ep 0.3976 (added 0.0099) | best energy seen 0.4123
+# fashion own 0 M 16 table 0 b1 800 rungs 230 swaps 0.55 smallest eigenvalue of the soft part -5.5e-10
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+RESULT fashion own 0 M 16 table 0 b1 800 | largest F/D0 sampling 0.4149 0.4123 coldest entropy 0.06 0.06 | ep 0.3976 (added 0.0099) | best energy seen 0.4105
+# fashion own 0 M 16 table 1 b1 300 rungs 244 swaps 0.72 smallest eigenvalue of the soft part -5.5e-10
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+354 | 0.3754  0.3847 0.3848 | 0.5406  0.5572 0.5557 | 1.481  1.544 1.530
+476 | 0.4108  0.4236 0.4226 | 0.4953  0.5195 0.5146 | 1.019  1.155 1.108
+640 | 0.4355  0.4449 0.4428 | 0.4755  0.4969 0.4917 | 0.648  0.843 0.792
+RESULT fashion own 0 M 16 table 1 b1 300 | largest F/D0 sampling 0.4689 0.4652 coldest entropy 0.13 0.06 | ep 0.4434 (added 0.0080) | best energy seen 0.4639
+# fashion own 0 M 16 table 1 b1 800 rungs 230 swaps 0.45 smallest eigenvalue of the soft part -5.5e-10
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+RESULT fashion own 0 M 16 table 1 b1 800 | largest F/D0 sampling 0.4645 0.4619 coldest entropy 0.00 0.07 | ep 0.4434 (added 0.0080) | best energy seen 0.4613
+# fashion own 0 M 256 table 0 b1 300 rungs 244 swaps 0.66 smallest eigenvalue of the soft part -5.5e-10
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+354 | -0.0970  -0.0975 -0.0973 | 0.3773  0.3789 0.3792 | 4.253  4.266 4.267
+476 | 0.0153  0.0167 0.0164 | 0.3116  0.3233 0.3197 | 3.571  3.693 3.652
+640 | 0.0839  0.0896 0.0888 | 0.2594  0.2839 0.2815 | 2.843  3.148 3.121
+861 | 0.1233  0.1356 0.1342 | 0.2176  0.2592 0.2544 | 2.054  2.689 2.614
+1157 | 0.1436  0.1650 0.1625 | 0.1896  0.2429 0.2363 | 1.349  2.280 2.161
+RESULT fashion own 0 M 256 table 0 b1 300 | largest F/D0 sampling 0.2005 0.1955 coldest entropy 1.56 1.43 | ep 0.1540 (added 0.0104) | best energy seen 0.2120
+# fashion own 0 M 256 table 0 b1 800 rungs 230 swaps 0.37 smallest eigenvalue of the soft part -5.5e-10
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+861 | 0.1233  0.1291 0.1280 | 0.2176  0.2364 0.2306 | 2.054  2.336 2.234
+1157 | 0.1436  0.1532 0.1510 | 0.1896  0.2144 0.2076 | 1.349  1.792 1.657
+RESULT fashion own 0 M 256 table 0 b1 800 | largest F/D0 sampling 0.1785 0.1741 coldest entropy 0.35 0.64 | ep 0.1540 (added 0.0104) | best energy seen 0.1801
+# fashion own 0 M 93 table 0 b1 300 rungs 244 swaps 0.67 smallest eigenvalue of the soft part -5.5e-10
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+354 | 0.0631  0.0639 0.0632 | 0.3973  0.4001 0.3994 | 2.996  3.011 3.010
+476 | 0.1404  0.1432 0.1417 | 0.3372  0.3515 0.3462 | 2.373  2.508 2.462
+640 | 0.1885  0.1918 0.1893 | 0.2919  0.3182 0.3121 | 1.676  2.048 1.989
+861 | 0.2102  0.2212 0.2178 | 0.2572  0.2989 0.2921 | 1.023  1.690 1.618
+RESULT fashion own 0 M 93 table 0 b1 300 | largest F/D0 sampling 0.2618 0.2555 coldest entropy 0.96 0.88 | ep 0.2193 (added 0.0091) | best energy seen 0.2639
+# fashion own 0 M 93 table 0 b1 800 rungs 230 swaps 0.53 smallest eigenvalue of the soft part -5.5e-10
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+861 | 0.2102  0.2153 0.2133 | 0.2572  0.2806 0.2712 | 1.023  1.422 1.260
+RESULT fashion own 0 M 93 table 0 b1 800 | largest F/D0 sampling 0.2438 0.2380 coldest entropy 0.38 0.38 | ep 0.2193 (added 0.0091) | best energy seen 0.2407
+# mnist own 0 M 16 table 0 b1 300 rungs 244 swaps 0.56 smallest eigenvalue of the soft part -4.7e-09
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+354 | 0.3498  0.3535 0.3526 | 0.4259  0.4493 0.4464 | 0.682  0.857 0.839
+476 | 0.3626  0.3740 0.3724 | 0.3815  0.4230 0.4194 | 0.228  0.590 0.566
+RESULT mnist own 0 M 16 table 0 b1 300 | largest F/D0 sampling 0.3990 0.3951 coldest entropy -0.11 -0.17 | ep 0.3640 (added 0.0014) | best energy seen 0.3903
+# mnist own 0 M 16 table 0 b1 800 rungs 230 swaps 0.26 smallest eigenvalue of the soft part -4.7e-09
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+RESULT mnist own 0 M 16 table 0 b1 800 | largest F/D0 sampling 0.4490 0.4372 coldest entropy -2.05 -1.82 | ep 0.3640 (added 0.0014) | best energy seen 0.3999
+# mnist own 0 M 16 table 1 b1 300 rungs 244 swaps 0.69 smallest eigenvalue of the soft part -4.7e-09
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+354 | 0.3816  0.3801 0.3784 | 0.4532  0.4740 0.4686 | 0.642  0.840 0.807
+476 | 0.3936  0.4007 0.3979 | 0.4080  0.4517 0.4451 | 0.173  0.613 0.568
+RESULT mnist own 0 M 16 table 1 b1 300 | largest F/D0 sampling 0.4281 0.4231 coldest entropy -0.08 -0.16 | ep 0.3944 (added 0.0008) | best energy seen 0.4181
+# mnist own 0 M 16 table 1 b1 800 rungs 230 swaps 0.21 smallest eigenvalue of the soft part -4.7e-09
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+RESULT mnist own 0 M 16 table 1 b1 800 | largest F/D0 sampling 0.4576 0.4456 coldest entropy -1.28 -0.72 | ep 0.3944 (added 0.0008) | best energy seen 0.4318
+# mnist own 0 M 256 table 0 b1 300 rungs 244 swaps 0.64 smallest eigenvalue of the soft part -4.7e-09
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+354 | -0.1094  -0.1119 -0.1122 | 0.3099  0.3085 0.3093 | 3.760  3.764 3.775
+476 | -0.0112  -0.0117 -0.0127 | 0.2443  0.2564 0.2498 | 3.079  3.228 3.160
+640 | 0.0471  0.0519 0.0495 | 0.1930  0.2204 0.2139 | 2.364  2.728 2.664
+861 | 0.0788  0.0918 0.0884 | 0.1525  0.1987 0.1920 | 1.606  2.324 2.256
+1157 | 0.0925  0.1174 0.1131 | 0.1198  0.1866 0.1798 | 0.799  2.024 1.952
+RESULT mnist own 0 M 256 table 0 b1 300 | largest F/D0 sampling 0.1506 0.1451 coldest entropy 1.37 1.48 | ep 0.0963 (added 0.0037) | best energy seen 0.1653
+# mnist own 0 M 256 table 0 b1 800 rungs 230 swaps 0.60 smallest eigenvalue of the soft part -4.7e-09
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+861 | 0.0788  0.0837 0.0821 | 0.1525  0.1704 0.1656 | 1.606  1.887 1.818
+1157 | 0.0925  0.1036 0.1009 | 0.1198  0.1555 0.1492 | 0.799  1.521 1.414
+RESULT mnist own 0 M 256 table 0 b1 800 | largest F/D0 sampling 0.1275 0.1230 coldest entropy 0.81 0.95 | ep 0.0963 (added 0.0037) | best energy seen 0.1356
+# mnist own 0 M 93 table 0 b1 300 rungs 244 swaps 0.66 smallest eigenvalue of the soft part -4.7e-09
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+354 | 0.0512  0.0498 0.0482 | 0.3233  0.3290 0.3254 | 2.440  2.500 2.482
+476 | 0.1120  0.1145 0.1119 | 0.2597  0.2830 0.2763 | 1.780  2.030 1.979
+640 | 0.1430  0.1541 0.1504 | 0.2107  0.2585 0.2508 | 1.098  1.691 1.628
+RESULT mnist own 0 M 93 table 0 b1 300 | largest F/D0 sampling 0.2162 0.2074 coldest entropy 0.87 0.57 | ep 0.1570 (added 0.0141) | best energy seen 0.2127
+# mnist own 0 M 93 table 0 b1 800 rungs 230 swaps 0.31 smallest eigenvalue of the soft part -4.7e-09
+# beta*D0 | F/D0 ep, sampling (two halves) | E/D0 | entropy per column
+RESULT mnist own 0 M 93 table 0 b1 800 | largest F/D0 sampling 0.1980 0.1913 coldest entropy 0.20 0.10 | ep 0.1570 (added 0.0141) | best energy seen 0.1917

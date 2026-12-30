@@ -1,0 +1,37 @@
+M  16 fashion own 0        D/D0 0.440 bits 2.90 (b(M) 2.29) error 35.78 | measured D/D0 0.457 error 40.68 | ratio D 0.96 error 0.88, with b(M) 1.05
+M  16 fashion pca 0        D/D0 0.674 bits 2.70 (b(M) 2.29) error 62.38 | measured D/D0 0.676 error 64.40 | ratio D 1.00 error 0.97, with b(M) 1.02
+M  16 fashion pca_rot 1    D/D0 0.438 bits 3.01 (b(M) 2.29) error 29.44 | measured D/D0 0.455 error 36.03 | ratio D 0.96 error 0.82, with b(M) 0.98
+M  16 mnist own 0          D/D0 0.398 bits 3.28 (b(M) 2.29) error 13.61 | measured D/D0 0.435 error 14.63 | ratio D 0.91 error 0.93, with b(M) 1.60
+M  16 mnist pca 0          D/D0 0.787 bits 2.51 (b(M) 2.29) error 56.74 | measured D/D0 0.785 error 59.73 | ratio D 1.00 error 0.95, with b(M) 0.98
+M  16 mnist pca_rot 1      D/D0 0.652 bits 2.61 (b(M) 2.29) error 33.89 | measured D/D0 0.638 error 34.46 | ratio D 1.02 error 0.98, with b(M) 1.08
+M  24 fashion own 0        D/D0 0.373 bits 3.52 (b(M) 2.79) error 31.05 | measured D/D0 0.394 error 35.84 | ratio D 0.95 error 0.87, with b(M) 1.02
+M  24 fashion pca 0        D/D0 0.669 bits 2.75 (b(M) 2.79) error 62.00 | measured D/D0 0.644 error 60.54 | ratio D 1.04 error 1.02, with b(M) 1.02
+M  24 fashion pca_rot 1    D/D0 0.401 bits 3.42 (b(M) 2.79) error 27.16 | measured D/D0 0.400 error 30.21 | ratio D 1.00 error 0.90, with b(M) 1.02
+M  24 mnist own 0          D/D0 0.335 bits 3.79 (b(M) 2.79) error 10.72 | measured D/D0 0.364 error 12.03 | ratio D 0.92 error 0.89, with b(M) 1.42
+M  24 mnist pca 0          D/D0 0.726 bits 3.34 (b(M) 2.79) error 49.50 | measured D/D0 0.739 error 52.86 | ratio D 0.98 error 0.94, with b(M) 1.02
+M  24 mnist pca_rot 1      D/D0 0.603 bits 3.15 (b(M) 2.79) error 29.64 | measured D/D0 0.592 error 29.11 | ratio D 1.02 error 1.02, with b(M) 1.11
+M  32 fashion own 0        D/D0 0.319 bits 4.15 (b(M) 3.15) error 27.57 | measured D/D0 0.351 error 31.92 | ratio D 0.91 error 0.86, with b(M) 1.06
+M  32 fashion pca 0        D/D0 0.588 bits 3.59 (b(M) 3.15) error 55.69 | measured D/D0 0.576 error 53.76 | ratio D 1.02 error 1.04, with b(M) 1.10
+M  32 fashion pca_rot 1    D/D0 0.368 bits 3.83 (b(M) 3.15) error 25.45 | measured D/D0 0.365 error 27.28 | ratio D 1.01 error 0.93, with b(M) 1.05
+M  32 mnist own 0          D/D0 0.290 bits 4.22 (b(M) 3.15) error 9.24 | measured D/D0 0.327 error 10.52 | ratio D 0.89 error 0.88, with b(M) 1.38
+M  32 mnist pca 0          D/D0 0.703 bits 3.67 (b(M) 3.15) error 46.77 | measured D/D0 0.706 error 48.87 | ratio D 1.00 error 0.96, with b(M) 1.04
+M  32 mnist pca_rot 1      D/D0 0.549 bits 3.79 (b(M) 3.15) error 25.73 | measured D/D0 0.560 error 26.77 | ratio D 0.98 error 0.96, with b(M) 1.11
+M  93 fashion own 0        D/D0 0.220 bits 5.67 (b(M) 4.55) error 23.29 | measured D/D0 0.254 error 25.31 | ratio D 0.87 error 0.92, with b(M) 1.01
+M  93 fashion pca 0        D/D0 0.523 bits 4.35 (b(M) 4.55) error 50.45 | measured D/D0 0.474 error 51.16 | ratio D 1.10 error 0.99, with b(M) 0.96
+M  93 fashion pca_rot 1    D/D0 0.250 bits 5.83 (b(M) 4.55) error 21.00 | measured D/D0 0.273 error 22.79 | ratio D 0.91 error 0.92, with b(M) 1.02
+M  93 fashion pca_unit 0   D/D0 0.575 bits 5.00 (b(M) 4.55) error 52.78 | measured D/D0 0.581 error 58.07 | ratio D 0.99 error 0.91, with b(M) 0.95
+M  93 fashion unit_rot 1   D/D0 0.481 bits 5.65 (b(M) 4.55) error 38.10 | measured D/D0 0.495 error 42.93 | ratio D 0.97 error 0.89, with b(M) 1.02
+M  93 mnist own 0          D/D0 0.166 bits 5.91 (b(M) 4.55) error 6.16 | measured D/D0 0.202 error 7.13 | ratio D 0.82 error 0.86, with b(M) 1.15
+M  93 mnist pca 0          D/D0 0.600 bits 5.27 (b(M) 4.55) error 35.37 | measured D/D0 0.606 error 37.70 | ratio D 0.99 error 0.94, with b(M) 1.06
+M  93 mnist pca_rot 1      D/D0 0.445 bits 5.26 (b(M) 4.55) error 19.88 | measured D/D0 0.435 error 19.75 | ratio D 1.02 error 1.01, with b(M) 1.14
+M  93 mnist pca_unit 0     D/D0 0.704 bits 4.90 (b(M) 4.55) error 48.96 | measured D/D0 0.712 error 50.55 | ratio D 0.99 error 0.97, with b(M) 1.01
+M  93 mnist unit_rot 1     D/D0 0.631 bits 5.25 (b(M) 4.55) error 35.57 | measured D/D0 0.631 error 36.80 | ratio D 1.00 error 0.97, with b(M) 1.07
+M 256 fashion own 0        D/D0 0.154 bits 7.20 (b(M) 5.91) error 21.53 | measured D/D0 0.192 error 23.11 | ratio D 0.80 error 0.93, with b(M) 0.99
+M 256 fashion pca 0        D/D0 0.401 bits 6.13 (b(M) 5.91) error 39.79 | measured D/D0 0.393 error 37.83 | ratio D 1.02 error 1.05, with b(M) 1.08
+M 256 fashion pca_rot 1    D/D0 0.188 bits 7.20 (b(M) 5.91) error 19.45 | measured D/D0 0.208 error 20.80 | ratio D 0.90 error 0.94, with b(M) 1.00
+M 256 mnist own 0          D/D0 0.102 bits 7.46 (b(M) 5.91) error 5.03 | measured D/D0 0.146 error 6.14 | ratio D 0.70 error 0.82, with b(M) 1.00
+M 256 mnist pca 0          D/D0 0.544 bits 6.22 (b(M) 5.91) error 30.52 | measured D/D0 0.536 error 31.27 | ratio D 1.02 error 0.98, with b(M) 1.02
+M 256 mnist pca_rot 1      D/D0 0.345 bits 7.08 (b(M) 5.91) error 16.00 | measured D/D0 0.345 error 16.22 | ratio D 1.00 error 0.99, with b(M) 1.13
+D: ratio 0.70-1.10, rms log ratio 0.097, within 0.8-1.25 33/34
+error: ratio 0.82-1.05, rms log ratio 0.091, within 0.8-1.25 34/34
+error with b(M): ratio 0.95-1.60, rms log ratio 0.129, within 0.8-1.25 31/34

@@ -1,0 +1,3 @@
+kmnist own 0 block shared error 68.75 D/D0 1.795 over 0.03 effective columns by weight 34.8 steps 1 last 0.0000
+kmnist pca 0 block shared error 55.64 D/D0 1.026 over 0.06 effective columns by weight 27.6 steps 1 last 0.0000
+kmnist pca_unit 0 full own error 47.71 D/D0 0.632 over 0.08 effective columns by weight 9.4 steps 13 last 0.0002

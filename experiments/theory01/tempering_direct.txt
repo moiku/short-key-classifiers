@@ -1,0 +1,28 @@
+# fashion own 0 M 16 table 0 log scale -0.27 D0 0.3305 swaps 0.42 agree up to beta*D0 40
+RESULT fashion own 0 M 16 table 0 | floor from sampling F/D0 -2.2365 at entropy 3.48 | zero-entropy value: sampling 0.8697 (added 3.1062) ep 0.3976 (added 0.0099) | best energy seen 0.4588
+# fashion own 0 M 16 table 1 log scale -0.27 D0 0.3305 swaps 0.36 agree up to beta*D0 123
+RESULT fashion own 0 M 16 table 1 | floor from sampling F/D0 -0.0973 at entropy 2.79 | zero-entropy value: sampling 0.5878 (added 0.6851) ep 0.4434 (added 0.0080) | best energy seen 0.4964
+# fashion own 0 M 256 table 0 log scale 0.02 D0 0.3305 swaps 0.48 agree up to beta*D0 298
+RESULT fashion own 0 M 256 table 0 | floor from sampling F/D0 -0.1755 at entropy 4.79 | zero-entropy value: sampling 0.2640 (added 0.4395) ep 0.1540 (added 0.0104) | best energy seen 0.2741
+# fashion own 0 M 256 table 1 log scale 0.02 D0 0.3305 swaps 0.56 agree up to beta*D0 32
+RESULT fashion own 0 M 256 table 1 | floor from sampling F/D0 -7.5449 at entropy 7.34 | zero-entropy value: sampling 0.9801 (added 8.5250) ep 0.1463 (added 0.0265) | best energy seen 0.2751
+# fashion own 0 M 93 table 0 log scale -0.01 D0 0.3305 swaps 0.53 agree up to beta*D0 257
+RESULT fashion own 0 M 93 table 0 | floor from sampling F/D0 -0.0555 at entropy 3.80 | zero-entropy value: sampling 0.3382 (added 0.3937) ep 0.2193 (added 0.0091) | best energy seen 0.3420
+# fashion own 0 M 93 table 1 log scale -0.01 D0 0.3305 swaps 0.42 agree up to beta*D0 502
+RESULT fashion own 0 M 93 table 1 | floor from sampling F/D0 0.2065 at entropy 2.79 | zero-entropy value: sampling 0.3280 (added 0.1215) ep 0.2186 (added 0.0693) | best energy seen 0.3386
+# fashion pca 0 M 93 table 0 log scale -0.92 D0 0.3060 swaps 0.63 agree up to beta*D0 5000
+RESULT fashion pca 0 M 93 table 0 | floor from sampling F/D0 0.5427 at entropy 0.87 | zero-entropy value: sampling 0.5443 (added 0.0016) ep 0.5886 (added 0.4470) | best energy seen 0.5460
+# mnist own 0 M 16 table 0 log scale 0.25 D0 0.2598 swaps 0.26 agree up to beta*D0 43
+RESULT mnist own 0 M 16 table 0 | floor from sampling F/D0 -1.6794 at entropy 3.19 | zero-entropy value: sampling 0.8189 (added 2.4983) ep 0.3640 (added 0.0014) | best energy seen 0.4740
+# mnist own 0 M 16 table 1 log scale 0.25 D0 0.2598 swaps 0.10 agree up to beta*D0 4643
+RESULT mnist own 0 M 16 table 1 | floor from sampling F/D0 0.5384 at entropy -0.57 | zero-entropy value: sampling 0.5383 (added 0.0000) ep 0.3944 (added 0.0008) | best energy seen 0.5016
+# mnist own 0 M 256 table 0 log scale 0.35 D0 0.2598 swaps 0.37 agree up to beta*D0 165
+RESULT mnist own 0 M 256 table 0 | floor from sampling F/D0 -0.7033 at entropy 5.36 | zero-entropy value: sampling 0.2597 (added 0.9630) ep 0.0963 (added 0.0037) | best energy seen 0.2177
+# mnist own 0 M 256 table 1 log scale 0.35 D0 0.2598 swaps 0.34 agree up to beta*D0 4643
+RESULT mnist own 0 M 256 table 1 | floor from sampling F/D0 0.2582 at entropy 1.77 | zero-entropy value: sampling 0.2666 (added 0.0084) ep 0.1084 (added 0.0046) | best energy seen 0.2542
+# mnist own 0 M 93 table 0 log scale 0.33 D0 0.2598 swaps 0.28 agree up to beta*D0 32
+RESULT mnist own 0 M 93 table 0 | floor from sampling F/D0 -5.5365 at entropy 5.77 | zero-entropy value: sampling 0.9974 (added 6.5338) ep 0.1570 (added 0.0141) | best energy seen 0.3035
+# mnist own 0 M 93 table 1 log scale 0.33 D0 0.2598 swaps 0.33 agree up to beta*D0 79
+RESULT mnist own 0 M 93 table 1 | floor from sampling F/D0 -1.5673 at entropy 4.99 | zero-entropy value: sampling 0.5136 (added 2.0809) ep 0.1580 (added 0.0446) | best energy seen 0.3088
+# mnist pca 0 M 93 table 0 log scale -0.58 D0 0.3062 swaps 0.63 agree up to beta*D0 5000
+RESULT mnist pca 0 M 93 table 0 | floor from sampling F/D0 0.6098 at entropy 0.34 | zero-entropy value: sampling 0.6101 (added 0.0004) ep 0.6143 (added 0.1252) | best energy seen 0.6105

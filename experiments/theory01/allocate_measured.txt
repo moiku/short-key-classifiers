@@ -1,0 +1,10 @@
+fashion own 0 m: measured error 23.42 se 0.24 D/D0 0.2232 tables 8
+fashion own 0 shuffled: measured error 27.64 se 1.27 D/D0 0.3048 tables 8
+fashion own 0 teacher 18.83 measured error 25.76 se 0.75 D/D0 0.255 cross-entropy 24.87 se 0.20
+fashion pca 0 m: measured error 34.01 se 1.77 D/D0 0.3631 tables 8
+fashion pca 0 shuffled: measured error 55.26 se 3.09 D/D0 0.5333 tables 8
+mnist own 0 m: measured error 7.09 se 0.15 D/D0 0.2003 tables 8
+mnist own 0 shuffled: measured error 7.96 se 0.18 D/D0 0.2456 tables 8
+mnist own 0 teacher 3.83 measured error 7.11 se 0.19 D/D0 0.200 cross-entropy 7.02 se 0.15
+mnist pca 0 m: measured error 26.72 se 0.69 D/D0 0.5164 tables 8
+mnist pca 0 shuffled: measured error 43.86 se 1.60 D/D0 0.6662 tables 8

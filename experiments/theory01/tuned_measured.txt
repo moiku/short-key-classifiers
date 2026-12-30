@@ -1,0 +1,8 @@
+fashion own_tuned 0 teacher 18.83 measured error 24.45 se 0.38 D/D0 0.217 cross-entropy 23.64 se 0.10
+fashion pca_tuned 0 teacher 17.18 measured error 45.12 se 0.84 D/D0 0.407 cross-entropy 31.34 se 0.29
+fashion pca_unit_tuned 0 teacher 17.31 measured error 42.94 se 0.85 D/D0 0.425 cross-entropy 30.81 se 0.33
+fashion unit_rot_tuned 1 teacher 17.32 measured error 41.58 se 0.68 D/D0 0.476 cross-entropy 32.44 se 0.23
+mnist own_tuned 0 teacher 3.83 measured error 6.08 se 0.05 D/D0 0.153 cross-entropy 5.95 se 0.07
+mnist pca_tuned 0 teacher 9.60 measured error 35.67 se 0.76 D/D0 0.583 cross-entropy 30.22 se 0.46
+mnist pca_unit_tuned 0 teacher 9.70 measured error 35.38 se 0.80 D/D0 0.568 cross-entropy 30.12 se 0.43
+mnist unit_rot_tuned 1 teacher 9.70 measured error 35.36 se 0.47 D/D0 0.611 cross-entropy 31.49 se 0.33

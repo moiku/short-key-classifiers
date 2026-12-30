@@ -1,0 +1,17 @@
+[project]
+name = "short-key-classifiers"
+version = "0.1.0"
+description = "Classifiers whose weights are generated from short keys (seeds)"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy==2.5.3",
+    "scipy>=1.18.1",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "matplotlib>=3.11.2",
+]

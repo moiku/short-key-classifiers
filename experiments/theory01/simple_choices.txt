@@ -1,0 +1,15 @@
+score | rank corr MNIST, Fashion (15 conditions each) | pairs in the right order (error differs by > 3 se) | error value at M other than 93: within 0.8-1.25
+finite choice, no fit       1.00  0.99 | 188/188 | 24/24, ratio 0.82-1.05, rms log ratio 0.095
+b(M), no fit                0.99  0.99 | 186/188 | 21/24, ratio 0.98-1.60, rms log ratio 0.147
+gap, native order          -0.35  0.65 | 117/188 |  8/24, ratio 0.21-2.62, rms log ratio 0.788
+gap, random orders          0.02  0.92 | 141/188 |  6/24, ratio 0.20-3.99, rms log ratio 0.805
+equal, native order         0.14  0.96 | 146/188 |  6/24, ratio 0.59-4.30, rms log ratio 0.580
+equal, random orders        0.98  0.90 | 179/188 |  8/24, ratio 0.50-2.40, rms log ratio 0.427
+entropy, native order       0.11  0.99 | 147/188 |  8/24, ratio 0.43-4.34, rms log ratio 0.587
+entropy, random orders      0.97  0.85 | 176/188 |  7/24, ratio 0.56-3.08, rms log ratio 0.457
+fixed, native order         0.97  0.92 | 179/188 | 11/24, ratio 0.54-2.03, rms log ratio 0.351
+fixed, random orders        0.99  0.99 | 187/188 |  8/24, ratio 0.56-2.32, rms log ratio 0.380
+equal_H, native order       0.53  0.90 | 155/188 | 10/24, ratio 0.54-3.07, rms log ratio 0.493
+equal_H, random orders      0.97  0.99 | 186/188 |  6/24, ratio 0.61-1.61, rms log ratio 0.337
+fixed_H, native order       1.00  0.92 | 182/188 | 10/24, ratio 0.56-1.65, rms log ratio 0.313
+fixed_H, random orders      1.00  0.98 | 188/188 | 14/24, ratio 0.67-1.51, rms log ratio 0.229

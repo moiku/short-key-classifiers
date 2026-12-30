@@ -1,0 +1,8 @@
+mnist own 0 top ten share 0.678
+mnist pca 0 top ten share 0.713
+mnist pca_rot 1 top ten share 0.341
+mnist pca_unit 0 top ten share 0.688
+fashion own 0 top ten share 0.707
+fashion pca 0 top ten share 0.823
+fashion pca_rot 1 top ten share 0.410
+fashion pca_unit 0 top ten share 0.764

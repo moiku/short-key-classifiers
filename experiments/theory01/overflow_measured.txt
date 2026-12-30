@@ -1,0 +1,4 @@
+fashion own 0 table P teacher 18.83 measured error 25.47 se 0.77 D/D0 0.247 cross-entropy 24.54 se 0.16
+fashion pca 0 table P teacher 17.18 measured error 49.33 se 1.28 D/D0 0.452 cross-entropy 34.40 se 0.77
+mnist own 0 table P teacher 3.83 measured error 7.22 se 0.07 D/D0 0.204 cross-entropy 7.07 se 0.06
+mnist pca 0 table P teacher 9.60 measured error 39.13 se 0.80 D/D0 0.614 cross-entropy 33.11 se 0.42

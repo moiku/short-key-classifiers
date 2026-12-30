@@ -1,0 +1,10 @@
+fashion own 0 separate error 75.54 se 1.41 D/D0 2.134
+fashion pca 0 separate error 49.84 se 0.88 D/D0 0.909
+fashion pca_rot 1 separate error 54.92 se 1.77 D/D0 0.859
+fashion pca_unit 0 separate error 60.95 se 0.47 D/D0 0.923
+fashion unit_rot 1 separate error 47.71 se 0.57 D/D0 0.815
+mnist own 0 separate error 54.85 se 2.28 D/D0 1.634
+mnist pca 0 separate error 44.26 se 0.76 D/D0 0.954
+mnist pca_rot 1 separate error 33.62 se 0.61 D/D0 0.749
+mnist pca_unit 0 separate error 57.27 se 0.55 D/D0 1.022
+mnist unit_rot 1 separate error 41.61 se 0.58 D/D0 1.008

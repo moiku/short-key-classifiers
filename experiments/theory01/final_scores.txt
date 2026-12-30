@@ -1,0 +1,85 @@
+mnist:own:0:16:U:joint qmnist50k teacher 3.84 error 16.418 se 0.601 tables 24
+mnist:own:0:16:U:joint test teacher 3.18 error 15.585 se 0.586 tables 24
+mnist:own:0:93:U:joint qmnist50k teacher 3.84 error 7.339 se 0.086 tables 24
+mnist:own:0:93:U:joint test teacher 3.18 error 6.644 se 0.091 tables 24
+mnist:own:0:256:U:joint qmnist50k teacher 3.84 error 6.038 se 0.045 tables 24
+mnist:own:0:256:U:joint test teacher 3.18 error 5.365 se 0.053 tables 24
+mnist:pca:0:16:U:joint qmnist50k teacher 9.84 error 58.474 se 0.897 tables 24
+mnist:pca:0:16:U:joint test teacher 8.88 error 57.837 se 0.930 tables 24
+mnist:pca:0:93:U:joint qmnist50k teacher 9.84 error 39.833 se 0.688 tables 24
+mnist:pca:0:93:U:joint test teacher 8.88 error 39.113 se 0.724 tables 24
+mnist:pca:0:256:U:joint qmnist50k teacher 9.84 error 31.271 se 0.537 tables 24
+mnist:pca:0:256:U:joint test teacher 8.88 error 30.111 se 0.548 tables 24
+mnist:pca_rot:1:16:U:joint qmnist50k teacher 9.84 error 36.109 se 0.577 tables 24
+mnist:pca_rot:1:16:U:joint test teacher 8.89 error 35.176 se 0.598 tables 24
+mnist:pca_rot:1:93:U:joint qmnist50k teacher 9.84 error 20.062 se 0.138 tables 24
+mnist:pca_rot:1:93:U:joint test teacher 8.89 error 18.902 se 0.171 tables 24
+mnist:pca_rot:1:256:U:joint qmnist50k teacher 9.84 error 16.830 se 0.097 tables 24
+mnist:pca_rot:1:256:U:joint test teacher 8.89 error 15.744 se 0.115 tables 24
+fashion:own:0:16:U:joint test teacher 19.29 error 41.198 se 1.841 tables 24
+fashion:own:0:93:U:joint test teacher 19.29 error 25.146 se 0.207 tables 24
+fashion:own:0:256:U:joint test teacher 19.29 error 23.891 se 0.273 tables 24
+fashion:pca:0:16:U:joint test teacher 17.67 error 66.552 se 1.277 tables 24
+fashion:pca:0:93:U:joint test teacher 17.67 error 49.044 se 1.597 tables 24
+fashion:pca:0:256:U:joint test teacher 17.67 error 40.430 se 1.590 tables 24
+fashion:pca_rot:1:16:U:joint test teacher 17.67 error 35.230 se 0.731 tables 24
+fashion:pca_rot:1:93:U:joint test teacher 17.67 error 23.186 se 0.101 tables 24
+fashion:pca_rot:1:256:U:joint test teacher 17.67 error 21.262 se 0.085 tables 24
+kmnist:own:0:16:U:joint test teacher 33.48 error 56.100 se 0.473 tables 24
+kmnist:own:0:93:U:joint test teacher 33.48 error 45.973 se 0.193 tables 24
+kmnist:own:0:256:U:joint test teacher 33.48 error 43.529 se 0.124 tables 24
+kmnist:pca:0:16:U:joint test teacher 32.81 error 70.814 se 0.584 tables 24
+kmnist:pca:0:93:U:joint test teacher 32.81 error 58.233 se 0.425 tables 24
+kmnist:pca:0:256:U:joint test teacher 32.81 error 53.903 se 0.392 tables 24
+kmnist:pca_rot:1:16:U:joint test teacher 32.81 error 59.235 se 0.423 tables 24
+kmnist:pca_rot:1:93:U:joint test teacher 32.81 error 47.335 se 0.273 tables 24
+kmnist:pca_rot:1:256:U:joint test teacher 32.81 error 43.345 se 0.139 tables 24
+mnist:own:0:93:U:separate qmnist50k teacher 3.84 error 55.568 se 2.023 tables 24
+mnist:own:0:93:U:separate test teacher 3.18 error 54.906 se 2.071 tables 24
+mnist:pca:0:93:U:separate qmnist50k teacher 9.84 error 46.858 se 0.728 tables 24
+mnist:pca:0:93:U:separate test teacher 8.88 error 46.423 se 0.738 tables 24
+mnist:pca_unit:0:93:U:joint qmnist50k teacher 9.88 error 51.714 se 0.456 tables 24
+mnist:pca_unit:0:93:U:joint test teacher 8.94 error 50.912 se 0.456 tables 24
+mnist:pca_unit_tuned:0:93:U:joint qmnist50k teacher 9.88 error 36.014 se 0.800 tables 24
+mnist:pca_unit_tuned:0:93:U:joint test teacher 8.94 error 34.998 se 0.831 tables 24
+fashion:own:0:93:U:separate test teacher 19.29 error 76.231 se 1.585 tables 24
+fashion:pca:0:93:U:separate test teacher 17.67 error 52.018 se 1.338 tables 24
+fashion:pca_unit:0:93:U:joint test teacher 17.70 error 58.253 se 0.630 tables 24
+fashion:pca_unit_tuned:0:93:U:joint test teacher 17.70 error 41.345 se 0.998 tables 24
+mnist:own:0:93:P:joint qmnist50k teacher 3.84 error 7.175 se 0.079 tables 24
+mnist:own:0:93:P:joint test teacher 3.18 error 6.488 se 0.086 tables 24
+fashion:own:0:93:P:joint test teacher 19.29 error 25.477 se 0.152 tables 24
+mnist:own:0:93:ascii:text qmnist50k teacher 3.84 error 6.528 se nan tables 1
+mnist:own:0:93:ascii:text test teacher 3.18 error 6.210 se nan tables 1
+fashion:own:0:93:ascii:text test teacher 19.29 error 23.880 se nan tables 1
+T1 mnist:own:0:16:U:joint predicted 13.61 measured 16.42 ratio 0.829
+T1 mnist:own:0:93:U:joint predicted 6.16 measured 7.34 ratio 0.839
+T1 mnist:own:0:256:U:joint predicted 5.03 measured 6.04 ratio 0.833
+T1 mnist:pca:0:16:U:joint predicted 56.74 measured 58.47 ratio 0.970
+T1 mnist:pca:0:93:U:joint predicted 35.37 measured 39.83 ratio 0.888
+T1 mnist:pca:0:256:U:joint predicted 30.52 measured 31.27 ratio 0.976
+T1 mnist:pca_rot:1:16:U:joint predicted 33.89 measured 36.11 ratio 0.939
+T1 mnist:pca_rot:1:93:U:joint predicted 19.88 measured 20.06 ratio 0.991
+T1 mnist:pca_rot:1:256:U:joint predicted 16.00 measured 16.83 ratio 0.951
+T1 fashion:own:0:16:U:joint predicted 35.78 measured 41.20 ratio 0.868
+T1 fashion:own:0:93:U:joint predicted 23.29 measured 25.15 ratio 0.926
+T1 fashion:own:0:256:U:joint predicted 21.53 measured 23.89 ratio 0.901
+T1 fashion:pca:0:16:U:joint predicted 62.38 measured 66.55 ratio 0.937
+T1 fashion:pca:0:93:U:joint predicted 50.45 measured 49.04 ratio 1.029
+T1 fashion:pca:0:256:U:joint predicted 39.79 measured 40.43 ratio 0.984
+T1 fashion:pca_rot:1:16:U:joint predicted 29.44 measured 35.23 ratio 0.836
+T1 fashion:pca_rot:1:93:U:joint predicted 21.00 measured 23.19 ratio 0.906
+T1 fashion:pca_rot:1:256:U:joint predicted 19.45 measured 21.26 ratio 0.915
+T1 within 0.8-1.25: 18/18, rank corr 0.994 -> PASS
+T2 worse by {'mnist own': 48.23, 'mnist pca': 7.03, 'fashion own': 51.09, 'fashion pca': 2.97} -> PASS
+T3 better by {'mnist': 15.7, 'fashion': 16.91} -> PASS
+T4 ratio {'mnist': 0.84, 'fashion': 0.906} -> PASS
+reference kmnist:own:0:16:U:joint predicted 40.00 measured 56.10 ratio 0.713
+reference kmnist:own:0:93:U:joint predicted 28.20 measured 45.97 ratio 0.613
+reference kmnist:own:0:256:U:joint predicted 25.18 measured 43.53 ratio 0.578
+reference kmnist:pca:0:16:U:joint predicted 62.57 measured 70.81 ratio 0.884
+reference kmnist:pca:0:93:U:joint predicted 47.25 measured 58.23 ratio 0.811
+reference kmnist:pca:0:256:U:joint predicted 40.55 measured 53.90 ratio 0.752
+reference kmnist:pca_rot:1:16:U:joint predicted 45.47 measured 59.24 ratio 0.768
+reference kmnist:pca_rot:1:93:U:joint predicted 31.40 measured 47.34 ratio 0.663
+reference kmnist:pca_rot:1:256:U:joint predicted 27.96 measured 43.35 ratio 0.645

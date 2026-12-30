@@ -1,0 +1,11 @@
+M  93 fashion own_tuned 0  D/D0 0.191 bits 5.68 (b(M) 4.55) error 22.42 | measured D/D0 0.217 error 24.45 | ratio D 0.88 error 0.92, with b(M) 1.00
+M  93 fashion pca_tuned 0  D/D0 0.474 bits 4.31 (b(M) 4.55) error 48.05 | measured D/D0 0.407 error 45.12 | ratio D 1.16 error 1.07, with b(M) 1.03
+M  93 fashion pca_unit_tuned 0 D/D0 0.462 bits 4.72 (b(M) 4.55) error 41.68 | measured D/D0 0.425 error 42.94 | ratio D 1.09 error 0.97, with b(M) 0.99
+M  93 fashion unit_rot_tuned 1 D/D0 0.458 bits 5.72 (b(M) 4.55) error 36.45 | measured D/D0 0.476 error 41.58 | ratio D 0.96 error 0.88, with b(M) 1.03
+M  93 mnist own_tuned 0    D/D0 0.125 bits 5.89 (b(M) 4.55) error 5.32 | measured D/D0 0.153 error 6.08 | ratio D 0.82 error 0.87, with b(M) 1.09
+M  93 mnist pca_tuned 0    D/D0 0.575 bits 5.37 (b(M) 4.55) error 33.38 | measured D/D0 0.583 error 35.67 | ratio D 0.99 error 0.94, with b(M) 1.09
+M  93 mnist pca_unit_tuned 0 D/D0 0.558 bits 5.38 (b(M) 4.55) error 32.71 | measured D/D0 0.568 error 35.38 | ratio D 0.98 error 0.92, with b(M) 1.08
+M  93 mnist unit_rot_tuned 1 D/D0 0.616 bits 5.23 (b(M) 4.55) error 34.20 | measured D/D0 0.611 error 35.36 | ratio D 1.01 error 0.97, with b(M) 1.08
+D: ratio 0.82-1.16, rms log ratio 0.106, within 0.8-1.25 8/8
+error: ratio 0.87-1.07, rms log ratio 0.086, within 0.8-1.25 8/8
+error with b(M): ratio 0.99-1.09, rms log ratio 0.059, within 0.8-1.25 8/8

@@ -1,0 +1,11 @@
+kmnist own 0 M 16 teacher 17.68 measured error 42.43 se 0.83 D/D0 0.599 cross-entropy 38.97 se 0.51
+kmnist own 0 M 256 teacher 17.68 measured error 26.42 se 0.11 D/D0 0.308 cross-entropy 26.36 se 0.11
+kmnist own 0 teacher 17.68 measured error 29.67 se 0.15 D/D0 0.391 cross-entropy 29.43 se 0.14
+kmnist pca 0 M 16 teacher 19.89 measured error 62.98 se 0.89 D/D0 0.791 cross-entropy 58.86 se 0.90
+kmnist pca 0 M 256 teacher 19.89 measured error 42.26 se 0.46 D/D0 0.557 cross-entropy 39.45 se 0.50
+kmnist pca 0 teacher 19.89 measured error 49.27 se 0.63 D/D0 0.638 cross-entropy 45.01 se 0.33
+kmnist pca_rot 1 M 16 teacher 19.89 measured error 47.51 se 0.53 D/D0 0.681 cross-entropy 45.02 se 0.35
+kmnist pca_rot 1 M 256 teacher 19.89 measured error 29.22 se 0.14 D/D0 0.387 cross-entropy 29.12 se 0.14
+kmnist pca_rot 1 teacher 19.89 measured error 33.27 se 0.25 D/D0 0.479 cross-entropy 32.90 se 0.19
+kmnist pca_unit 0 teacher 19.99 measured error 57.67 se 0.39 D/D0 0.716 cross-entropy 53.12 se 0.30
+kmnist pca_unit_tuned 0 teacher 19.99 measured error 45.99 se 0.61 D/D0 0.598 cross-entropy 42.54 se 0.40

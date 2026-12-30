@@ -1,0 +1,32 @@
+M  16 fashion own 0        b(M) 2.29 used 2.75 log2M 4.00 | share of the gap  0.27 | cooperation 1.87 | error at the measured D / measured 0.91
+M  16 mnist own 0          b(M) 2.29 used 3.02 log2M 4.00 | share of the gap  0.43 | cooperation 1.71 | error at the measured D / measured 1.06
+M  16 fashion pca_rot 1    b(M) 2.29 used 2.83 log2M 4.00 | share of the gap  0.32 | cooperation 1.03 | error at the measured D / measured 0.84
+M  16 fashion pca 0        b(M) 2.29 used 2.68 log2M 4.00 | share of the gap  0.23 | cooperation 0.61 | error at the measured D / measured 0.97
+M  16 mnist pca_rot 1      b(M) 2.29 used 2.76 log2M 4.00 | share of the gap  0.28 | cooperation 0.47 | error at the measured D / measured 0.94
+M  16 mnist pca 0          b(M) 2.29 used 2.53 log2M 4.00 | share of the gap  0.14 | cooperation 0.44 | error at the measured D / measured 0.95
+M  32 fashion own 0        b(M) 3.15 used 3.77 log2M 5.00 | share of the gap  0.33 | cooperation 1.87 | error at the measured D / measured 0.93
+M  32 mnist own 0          b(M) 3.15 used 3.86 log2M 5.00 | share of the gap  0.38 | cooperation 1.71 | error at the measured D / measured 1.00
+M  32 fashion pca_rot 1    b(M) 3.15 used 3.88 log2M 5.00 | share of the gap  0.39 | cooperation 1.03 | error at the measured D / measured 0.93
+M  32 fashion pca 0        b(M) 3.15 used 3.72 log2M 5.00 | share of the gap  0.31 | cooperation 0.61 | error at the measured D / measured 1.02
+M  32 mnist pca_rot 1      b(M) 3.15 used 3.66 log2M 5.00 | share of the gap  0.27 | cooperation 0.47 | error at the measured D / measured 0.98
+M  32 mnist pca 0          b(M) 3.15 used 3.63 log2M 5.00 | share of the gap  0.25 | cooperation 0.44 | error at the measured D / measured 0.96
+M  93 fashion own 0        b(M) 4.55 used 5.08 log2M 6.54 | share of the gap  0.27 | cooperation 1.87 | error at the measured D / measured 0.96
+M  93 mnist own 0          b(M) 4.55 used 5.30 log2M 6.54 | share of the gap  0.37 | cooperation 1.71 | error at the measured D / measured 0.96
+M  93 fashion pca_rot 1    b(M) 4.55 used 5.35 log2M 6.54 | share of the gap  0.40 | cooperation 1.03 | error at the measured D / measured 0.95
+M  93 fashion pca 0        b(M) 4.55 used 5.00 log2M 6.54 | share of the gap  0.23 | cooperation 0.61 | error at the measured D / measured 0.91
+M  93 mnist pca_rot 1      b(M) 4.55 used 5.43 log2M 6.54 | share of the gap  0.44 | cooperation 0.47 | error at the measured D / measured 0.98
+M  93 fashion pca_unit 0   b(M) 4.55 used 4.89 log2M 6.54 | share of the gap  0.17 | cooperation 0.45 | error at the measured D / measured 0.92
+M  93 fashion unit_rot 1   b(M) 4.55 used 5.41 log2M 6.54 | share of the gap  0.43 | cooperation 0.45 | error at the measured D / measured 0.91
+M  93 mnist pca 0          b(M) 4.55 used 5.17 log2M 6.54 | share of the gap  0.31 | cooperation 0.44 | error at the measured D / measured 0.96
+M  93 mnist unit_rot 1     b(M) 4.55 used 5.25 log2M 6.54 | share of the gap  0.35 | cooperation 0.44 | error at the measured D / measured 0.97
+M  93 mnist pca_unit 0     b(M) 4.55 used 4.74 log2M 6.54 | share of the gap  0.10 | cooperation 0.35 | error at the measured D / measured 0.99
+M 256 fashion own 0        b(M) 5.91 used 6.25 log2M 8.00 | share of the gap  0.16 | cooperation 1.87 | error at the measured D / measured 0.97
+M 256 mnist own 0          b(M) 5.91 used 6.30 log2M 8.00 | share of the gap  0.18 | cooperation 1.71 | error at the measured D / measured 0.94
+M 256 fashion pca_rot 1    b(M) 5.91 used 6.82 log2M 8.00 | share of the gap  0.43 | cooperation 1.03 | error at the measured D / measured 0.95
+M 256 fashion pca 0        b(M) 5.91 used 6.25 log2M 8.00 | share of the gap  0.16 | cooperation 0.61 | error at the measured D / measured 1.03
+M 256 mnist pca_rot 1      b(M) 5.91 used 7.07 log2M 8.00 | share of the gap  0.55 | cooperation 0.47 | error at the measured D / measured 0.99
+M 256 mnist pca 0          b(M) 5.91 used 6.38 log2M 8.00 | share of the gap  0.22 | cooperation 0.44 | error at the measured D / measured 0.95
+M 16: rank corr of share and cooperation 0.54 (n = 6)
+M 32: rank corr of share and cooperation 0.77 (n = 6)
+M 93: rank corr of share and cooperation 0.24 (n = 10)
+M 256: rank corr of share and cooperation -0.60 (n = 6)

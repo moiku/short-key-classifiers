@@ -1,0 +1,4 @@
+fashion own 0 M 93 D/D0 0.2130 sd 0.0112 log scale -0.00 extrapolated part of D/D0 0.0337 last entropy 1.78 table P
+fashion pca 0 M 93 D/D0 0.4572 sd 0.0358 log scale -0.48 extrapolated part of D/D0 0.8137 last entropy 5.04 table P
+mnist own 0 M 93 D/D0 0.1590 sd 0.0041 log scale 0.37 extrapolated part of D/D0 0.0315 last entropy 1.46 table P
+mnist pca 0 M 93 D/D0 0.6125 sd 0.0198 log scale -0.63 extrapolated part of D/D0 0.1021 last entropy 3.12 table P

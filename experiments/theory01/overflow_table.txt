@@ -1,0 +1,7 @@
+M  93 fashion own 0        D/D0 0.213 bits 5.82 (b(M) 4.55) error 23.09 | measured D/D0 0.247 error 25.47 | ratio D 0.86 error 0.91, with b(M) 1.01
+M  93 fashion pca 0        D/D0 0.457 bits 5.24 (b(M) 4.55) error 44.83 | measured D/D0 0.452 error 49.33 | ratio D 1.01 error 0.91, with b(M) 1.00
+M  93 mnist own 0          D/D0 0.159 bits 6.04 (b(M) 4.55) error 6.03 | measured D/D0 0.204 error 7.22 | ratio D 0.78 error 0.84, with b(M) 1.13
+M  93 mnist pca 0          D/D0 0.613 bits 5.06 (b(M) 4.55) error 36.77 | measured D/D0 0.614 error 39.13 | ratio D 1.00 error 0.94, with b(M) 1.03
+D: ratio 0.78-1.01, rms log ratio 0.145, within 0.8-1.25 3/4
+error: ratio 0.84-0.94, rms log ratio 0.117, within 0.8-1.25 4/4
+error with b(M): ratio 1.00-1.13, rms log ratio 0.063, within 0.8-1.25 4/4
