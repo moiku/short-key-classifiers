@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# Nested bound (not in the final paper; kept as a supplement) for "Predicting the Error of Classifiers Generated from Short Keys"
+# Nested bound (not in the final paper; kept as a supplement) for "Why Classifiers from Short Keys Work"
 
 `n` columns, `M` candidates per column. A candidate of column `j` has law `P j` on a measurable
 space `W` (in the paper `W = ℝ^k`). All candidates are independent. A table of all candidates is

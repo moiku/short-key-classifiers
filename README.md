@@ -2,7 +2,7 @@
 
 Code, frozen predictions, raw outputs and formal proofs for the paper
 
-> Gendo Kumoi, *Predicting the Error of Classifiers Generated from Short Keys Without Searching for the Key*, 2026. (arXiv link to be added)
+> Gendo Kumoi, *Why Classifiers from Short Keys Work: Predicting Their Error Without Key Search*, 2026. (arXiv link to be added)
 
 A 57-character string can hold a digit classifier: every character, raised to ten powers in overflowing 64-bit integers, gives the ten weights of one feature. The paper predicts the error rate of the key with the smallest distortion without searching for it, and explains why such short keys work and what costs them accuracy.
 
@@ -21,7 +21,7 @@ These need no images:
 
 ```bash
 uv run python paper/check_numbers.py   # recomputes numbers quoted in the text from the stored outputs
-uv run python paper/make_tables.py     # Tables 1 and 3
+uv run python paper/make_tables.py     # Tables 1, 2, 4 and 5
 uv run python paper/make_figures.py    # Figures 2 to 4
 uv run python paper/make_overview.py   # Figure 1
 shasum -a 256 -c experiments/theory01/final_sha256.txt   # the files frozen before the test
@@ -36,8 +36,8 @@ Run the scripts of `experiments/theory01/` inside that folder. Their first lines
 | paper | script |
 |---|---|
 | 4.1 curve from distortion to error | `column_bits.py`, `column_exact.py`, `used_bits.py`, `pair_theory.py` |
-| 4.2 uncoupled estimate | `coords.py predict` |
-| 4.3 coupled estimate | `finite_choice.py` |
+| 4.2 uncoupled estimate | `coords.py predict`, `uncoupled.py` |
+| 4.3 coupled estimate | `finite_choice.py`; other rules of extrapolation: `extrapolation.py` |
 | 5.1 key search on validation images | `coords.py measure`, `../exp01/engine.cpp`, `margin_search.cpp` |
 | 5.3 test run | `final_test.py`, `final_compare.py`, `teacher_split.py`; plan in `TEST_PLAN.md` |
 | 5.4 overflowing powers, 200 tables of each kind | `../exp01/stage2_main.py`, `stage2_judge.py`, `stage5_fashion.py`; error rates with `pair_theory.py judge` |
@@ -46,6 +46,8 @@ Run the scripts of `experiments/theory01/` inside that folder. Their first lines
 | 6.2 shared scale | `split_effects.py`, `coords.py` with `_tuned` features |
 | 6.3 bits cannot move | `chain_levels.py`, `importance.py`, `allocate.py` |
 | 7 origin of the bias | `long_search.py`, `tempering.py` |
+| 7 unequal bits and refinement combined | `allocate_refine.py` |
+| Appendix B computing time | `timing.py` |
 | Appendix A | `lean/` (Proposition 1), `theorem_check.py`, `gordon_bound.py`, `nested_vs_sidorenko.py` |
 
 `data/exp01/sizes_*.npy` hold the tuned column scales. They were computed from the training images by `split_effects.py DATASET COORDS SEED full own` and are stored because the frozen program reads them.

@@ -21,13 +21,9 @@ pred = {l.split()[0]: float(l.split()[1]) for l in rd("final_predictions.txt")}
 C = [f"{d}:{h}:{s}:{M}:U:joint" for d in ("mnist", "fashion") for h, s in (("own", 0), ("pca", 0), ("pca_rot", 1)) for M in (16, 93, 256)]
 r = np.array([pred[c] / test[c] for c in C])
 print("5.3 coupled ratios", r.min().round(3), r.max().round(3), "below one", (r < 1).sum(), "inside", ((r >= .8) & (r <= 1.25)).sum(), "rank corr", round(sp([pred[c] for c in C], [test[c] for c in C]), 4))
-unc = {}
-for l in rd("final_compare.txt"):
-    m = re.match(r"(\S+) ratio (\S+) \| b\(M\) (\S+)", l)
-    if m:
-        unc[m[1]] = float(m[3])
+unc = {l.split()[0]: float(l.split()[1]) / test[l.split()[0]] for l in rd("uncoupled.txt")}
 u = np.array([unc[c] for c in C])
-print("5.3 uncoupled", u.min(), u.max(), "inside", ((u >= .8) & (u <= 1.25)).sum(), "closer (|log|)", (abs(np.log(u)) < abs(np.log(r))).sum(), "closer (abs)", (abs(u - 1) < abs(r - 1)).sum())
+print("5.3 uncoupled", u.min().round(3), u.max().round(3), "inside", ((u >= .8) & (u <= 1.25)).sum(), "closer (|log|)", (abs(np.log(u)) < abs(np.log(r))).sum(), "closer (abs)", (abs(u - 1) < abs(r - 1)).sum())
 ex, sh, first, gap = [], [], [], {"mnist": [], "fashion": []}
 for l in rd("teacher_split.txt"):
     m = re.match(r"(\S+) teacher: curve images (\S+) fit (\S+) validation (\S+) test (\S+) \| excess ratio, test teacher (\S+) same-image teacher (\S+) \| shifted prediction \S+ measured \S+ ratio (\S+)", l)
@@ -81,3 +77,18 @@ for d in ("mnist", "fashion"):
 for l in rd("chain_levels.txt"):
     if "total only D/D0" in l:
         print("6.3", l.split(" | levels")[0], "|", l.split("share in dependence ")[1][:4])
+sd = {}
+for l in rd("final_scores.txt"):
+    q = l.split()
+    if q[0] in C and q[1] in ("qmnist50k", "test") and q[2] == "teacher" and q[0] not in sd:
+        sd[q[0]] = float(q[7]) * 24**0.5
+print("5.3 sd between tables", {k: (round(min(v), 1), round(max(v), 1)) for k in ("mnist:own", "mnist:pca:", "fashion:own", "fashion:pca:") for v in [[x for c, x in sd.items() if c.startswith(k)]]})
+print("5.3 mean relative deviation: coupled %.1f%% uncoupled %.1f%%" % (100 * abs(r - 1).mean(), 100 * abs(u - 1).mean()))
+print("B bits for storing the allocation", round(57 * math.log2(10), 1))
+A = {}
+for l in rd("allocate_refine.txt"):
+    q = l.split()
+    A.setdefault((q[0], q[1]), []).append([float(q[i]) for i in (6, 8, 11, 13)])
+for k, v in A.items():
+    e = np.array(v); a, b = e[:, 0] - e[:, 2], e[:, 1] - e[:, 3]
+    print("7", *k, "gain of bits %.2f, refined %.2f, overlap %.0f%%" % (a.mean(), b.mean(), 100 * (1 - b.mean() / a.mean())))

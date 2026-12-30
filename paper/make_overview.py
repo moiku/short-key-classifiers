@@ -94,7 +94,7 @@ def overview():
     fig, ax = plt.subplots(2, 2, figsize=(6.5, 5.3))
     (a, d), (b, c) = ax
     key_panel(a); r = cooperation(b); prediction(d)
-    pairs(c, [("one scale\nMNIST", *U("mnist")), ("one scale\nFashion", *U("fashion")), ("equal bits\nMNIST", *BITS("mnist")), ("equal bits\nFashion", *BITS("fashion"))])
+    pairs(c, [("one scale\nMNIST, test", *U("mnist")), ("one scale\nFashion, test", *U("fashion")), ("equal bits\nMNIST, val.", *BITS("mnist")), ("equal bits\nFashion, val.", *BITS("fashion"))])
     a.set_title("(a) a short key picks all the weights", loc="left", fontsize=9)
     b.set_title("(c) why it works: joint choice", loc="left", fontsize=9)
     c.set_title("(d) two costs, error (%)", loc="left", fontsize=9)

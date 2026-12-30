@@ -1,0 +1,90 @@
+fashion own 0 M 16 D/D0 0.4396 extrapolated 0.026 rule linear 3 (paper)
+fashion own 0 M 16 D/D0 0.4391 extrapolated 0.026 rule linear 2
+fashion own 0 M 16 D/D0 0.4409 extrapolated 0.028 rule linear 5
+fashion own 0 M 16 D/D0 0.4517 extrapolated 0.040 rule exponential 3
+fashion own 0 M 16 D/D0 0.3578 extrapolated 0.000 rule none
+fashion own 0 M 256 D/D0 0.1539 extrapolated 0.154 rule linear 3 (paper)
+fashion own 0 M 256 D/D0 0.1515 extrapolated 0.149 rule linear 2
+fashion own 0 M 256 D/D0 0.1595 extrapolated 0.165 rule linear 5
+fashion own 0 M 256 D/D0 0.1808 extrapolated 0.102 rule exponential 3
+fashion own 0 M 256 D/D0 0.0454 extrapolated 0.000 rule none
+fashion own 0 M 93 D/D0 0.2204 extrapolated 0.031 rule linear 3 (paper)
+fashion own 0 M 93 D/D0 0.2200 extrapolated 0.030 rule linear 2
+fashion own 0 M 93 D/D0 0.2213 extrapolated 0.033 rule linear 5
+fashion own 0 M 93 D/D0 0.2330 extrapolated 0.052 rule exponential 3
+fashion own 0 M 93 D/D0 0.1416 extrapolated 0.000 rule none
+fashion pca 0 M 16 D/D0 0.6737 extrapolated 0.261 without parabola 0 rule linear 3 (paper)
+fashion pca 0 M 16 D/D0 0.6710 extrapolated 0.256 without parabola 0 rule linear 2
+fashion pca 0 M 16 D/D0 0.6758 extrapolated 0.045 without parabola 0 rule linear 5
+fashion pca 0 M 16 D/D0 0.6817 extrapolated 0.054 without parabola 0 rule exponential 3
+fashion pca 0 M 16 D/D0 0.3064 extrapolated 0.000 without parabola 1 rule none
+fashion pca 0 M 256 D/D0 0.4005 extrapolated 0.089 without parabola 0 rule linear 3 (paper)
+fashion pca 0 M 256 D/D0 0.3996 extrapolated 0.086 without parabola 0 rule linear 2
+fashion pca 0 M 256 D/D0 0.4040 extrapolated 0.094 without parabola 0 rule linear 5
+fashion pca 0 M 256 D/D0 0.4103 extrapolated 0.105 without parabola 0 rule exponential 3
+fashion pca 0 M 256 D/D0 -0.9976 extrapolated 0.000 without parabola 1 rule none
+fashion pca 0 M 93 D/D0 0.5235 extrapolated 0.211 without parabola 0 rule linear 3 (paper)
+fashion pca 0 M 93 D/D0 0.5162 extrapolated 0.651 without parabola 0 rule linear 2
+fashion pca 0 M 93 D/D0 0.5320 extrapolated 0.224 without parabola 0 rule linear 5
+fashion pca 0 M 93 D/D0 0.5397 extrapolated 0.229 without parabola 0 rule exponential 3
+fashion pca 0 M 93 D/D0 -1.7428 extrapolated 0.000 without parabola 2 rule none
+fashion pca_rot 1 M 16 D/D0 0.4384 extrapolated 0.002 rule linear 3 (paper)
+fashion pca_rot 1 M 16 D/D0 0.4385 extrapolated 0.002 rule linear 2
+fashion pca_rot 1 M 16 D/D0 0.4383 extrapolated 0.002 rule linear 5
+fashion pca_rot 1 M 16 D/D0 0.4410 extrapolated 0.006 rule exponential 3
+fashion pca_rot 1 M 16 D/D0 0.4371 extrapolated 0.000 rule none
+fashion pca_rot 1 M 256 D/D0 0.1882 extrapolated 0.004 rule linear 3 (paper)
+fashion pca_rot 1 M 256 D/D0 0.1882 extrapolated 0.004 rule linear 2
+fashion pca_rot 1 M 256 D/D0 0.1883 extrapolated 0.004 rule linear 5
+fashion pca_rot 1 M 256 D/D0 0.1929 extrapolated 0.009 rule exponential 3
+fashion pca_rot 1 M 256 D/D0 0.1868 extrapolated 0.000 rule none
+fashion pca_rot 1 M 93 D/D0 0.2497 extrapolated 0.004 rule linear 3 (paper)
+fashion pca_rot 1 M 93 D/D0 0.2498 extrapolated 0.004 rule linear 2
+fashion pca_rot 1 M 93 D/D0 0.2496 extrapolated 0.004 rule linear 5
+fashion pca_rot 1 M 93 D/D0 0.2543 extrapolated 0.010 rule exponential 3
+fashion pca_rot 1 M 93 D/D0 0.2469 extrapolated 0.000 rule none
+mnist own 0 M 16 D/D0 0.3977 extrapolated 0.006 rule linear 3 (paper)
+mnist own 0 M 16 D/D0 0.3983 extrapolated 0.006 rule linear 2
+mnist own 0 M 16 D/D0 0.3977 extrapolated 0.007 rule linear 5
+mnist own 0 M 16 D/D0 0.4001 extrapolated 0.017 rule exponential 3
+mnist own 0 M 16 D/D0 0.3705 extrapolated 0.000 rule none
+mnist own 0 M 256 D/D0 0.1016 extrapolated 0.049 rule linear 3 (paper)
+mnist own 0 M 256 D/D0 0.1011 extrapolated 0.048 rule linear 2
+mnist own 0 M 256 D/D0 0.1025 extrapolated 0.052 rule linear 5
+mnist own 0 M 256 D/D0 0.1119 extrapolated 0.076 rule exponential 3
+mnist own 0 M 256 D/D0 0.0847 extrapolated 0.000 rule none
+mnist own 0 M 93 D/D0 0.1657 extrapolated 0.011 rule linear 3 (paper)
+mnist own 0 M 93 D/D0 0.1657 extrapolated 0.011 rule linear 2
+mnist own 0 M 93 D/D0 0.1661 extrapolated 0.012 rule linear 5
+mnist own 0 M 93 D/D0 0.1742 extrapolated 0.024 rule exponential 3
+mnist own 0 M 93 D/D0 0.1596 extrapolated 0.000 rule none
+mnist pca 0 M 16 D/D0 0.7870 extrapolated 0.024 rule linear 3 (paper)
+mnist pca 0 M 16 D/D0 0.7866 extrapolated 0.023 rule linear 2
+mnist pca 0 M 16 D/D0 0.7877 extrapolated 0.025 rule linear 5
+mnist pca 0 M 16 D/D0 0.7908 extrapolated 0.033 rule exponential 3
+mnist pca 0 M 16 D/D0 0.7164 extrapolated 0.000 rule none
+mnist pca 0 M 256 D/D0 0.5445 extrapolated 0.248 rule linear 3 (paper)
+mnist pca 0 M 256 D/D0 0.5411 extrapolated 0.240 rule linear 2
+mnist pca 0 M 256 D/D0 0.5500 extrapolated 0.138 rule linear 5
+mnist pca 0 M 256 D/D0 0.5704 extrapolated 0.099 rule exponential 3
+mnist pca 0 M 256 D/D0 0.3953 extrapolated 0.000 rule none
+mnist pca 0 M 93 D/D0 0.5996 extrapolated 0.047 rule linear 3 (paper)
+mnist pca 0 M 93 D/D0 0.5994 extrapolated 0.046 rule linear 2
+mnist pca 0 M 93 D/D0 0.6006 extrapolated 0.049 rule linear 5
+mnist pca 0 M 93 D/D0 0.6117 extrapolated 0.062 rule exponential 3
+mnist pca 0 M 93 D/D0 0.5584 extrapolated 0.000 rule none
+mnist pca_rot 1 M 16 D/D0 0.6524 extrapolated 0.004 rule linear 3 (paper)
+mnist pca_rot 1 M 16 D/D0 0.6526 extrapolated 0.004 rule linear 2
+mnist pca_rot 1 M 16 D/D0 0.6522 extrapolated 0.003 rule linear 5
+mnist pca_rot 1 M 16 D/D0 0.6545 extrapolated 0.008 rule exponential 3
+mnist pca_rot 1 M 16 D/D0 0.6504 extrapolated 0.000 rule none
+mnist pca_rot 1 M 256 D/D0 0.3446 extrapolated 0.005 rule linear 3 (paper)
+mnist pca_rot 1 M 256 D/D0 0.3449 extrapolated 0.006 rule linear 2
+mnist pca_rot 1 M 256 D/D0 0.3443 extrapolated 0.005 rule linear 5
+mnist pca_rot 1 M 256 D/D0 0.3504 extrapolated 0.013 rule exponential 3
+mnist pca_rot 1 M 256 D/D0 0.3406 extrapolated 0.000 rule none
+mnist pca_rot 1 M 93 D/D0 0.4454 extrapolated 0.003 rule linear 3 (paper)
+mnist pca_rot 1 M 93 D/D0 0.4455 extrapolated 0.003 rule linear 2
+mnist pca_rot 1 M 93 D/D0 0.4452 extrapolated 0.003 rule linear 5
+mnist pca_rot 1 M 93 D/D0 0.4492 extrapolated 0.008 rule exponential 3
+mnist pca_rot 1 M 93 D/D0 0.4430 extrapolated 0.000 rule none
