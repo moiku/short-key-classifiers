@@ -91,4 +91,9 @@ for l in rd("allocate_refine.txt"):
     A.setdefault((q[0], q[1]), []).append([float(q[i]) for i in (6, 8, 11, 13)])
 for k, v in A.items():
     e = np.array(v); a, b = e[:, 0] - e[:, 2], e[:, 1] - e[:, 3]
-    print("7", *k, "gain of bits %.2f, refined %.2f, overlap %.0f%%" % (a.mean(), b.mean(), 100 * (1 - b.mean() / a.mean())))
+    print("6.3", *k, "gain of bits %.2f, refined %.2f, overlap %.0f%%" % (a.mean(), b.mean(), 100 * (1 - b.mean() / a.mean())))
+X = [(l.split()[0], l.split()[1], int(l.split()[2]), float(f.split()[1]), float(f.split()[3])) for l in rd("extrapolated_share.txt") for f in l.split(" | ")[:3] for f in [f[f.index("D/D0"):]]]
+big = [x for x in X if x[4] / x[3] > 0.1]
+print("4.3 extrapolated part: tables", len(X), "above 10%", {h: sum(x[1] == h for x in big) for h in ("own", "pca", "pca_rot")}, "largest share", max(X, key=lambda x: x[4] / x[3]), "rotated at most %.3f" % max(x[4] / x[3] for x in X if x[1] == "pca_rot"))
+e = np.array(A["mnist", "pca"]), np.array(A["fashion", "pca"])
+print("6.3 refining after moving bits", [(round((v[:, 2] - v[:, 3]).mean(), 2), round((v[:, 2] - v[:, 3]).std(ddof=1) / 24**0.5, 2)) for v in e])

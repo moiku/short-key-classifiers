@@ -37,7 +37,7 @@ Run the scripts of `experiments/theory01/` inside that folder. Their first lines
 |---|---|
 | 4.1 curve from distortion to error | `column_bits.py`, `column_exact.py`, `used_bits.py`, `pair_theory.py` |
 | 4.2 uncoupled estimate | `coords.py predict`, `uncoupled.py` |
-| 4.3 coupled estimate | `finite_choice.py`; other rules of extrapolation: `extrapolation.py` |
+| 4.3 coupled estimate | `finite_choice.py`; other rules of extrapolation: `extrapolation.py`; extrapolated part of each table: `extrapolated_share.py` |
 | 5.1 key search on validation images | `coords.py measure`, `../exp01/engine.cpp`, `margin_search.cpp` |
 | 5.3 test run | `final_test.py`, `final_compare.py`, `teacher_split.py`; plan in `TEST_PLAN.md` |
 | 5.4 overflowing powers, 200 tables of each kind | `../exp01/stage2_main.py`, `stage2_judge.py`, `stage5_fashion.py`; error rates with `pair_theory.py judge` |
@@ -45,8 +45,8 @@ Run the scripts of `experiments/theory01/` inside that folder. Their first lines
 | 6.1 joint against separate choice | `separate_keys.py`, `split_effects.py` |
 | 6.2 shared scale | `split_effects.py`, `coords.py` with `_tuned` features |
 | 6.3 bits cannot move | `chain_levels.py`, `importance.py`, `allocate.py` |
+| 6.3 unequal bits and refinement combined | `allocate_refine.py` |
 | 7 origin of the bias | `long_search.py`, `tempering.py` |
-| 7 unequal bits and refinement combined | `allocate_refine.py` |
 | Appendix B computing time | `timing.py` |
 | Appendix A | `lean/` (Proposition 1), `theorem_check.py`, `gordon_bound.py`, `nested_vs_sidorenko.py` |
 

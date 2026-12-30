@@ -56,7 +56,7 @@ for q in ([P[j] for j in J], [B[j] for j in J]):
     col.append((f"{sum(0.8 <= v <= 1.25 for v in x)} of 18", f"{100 * sum(a) / 18:.1f}\\%", f"{sum(abs(p - m) for p, m in zip(q, E)) / 18:.1f} points", f"{100 * max(a):.0f}\\%", f"{sum((p - m) for p, m in zip(q, E)) / 18:+.1f} points".replace("-", "$-$").replace("+", "$+$"), f"{corr(q, E):.3f}"))
 near = sum(abs(P[j] - m) < abs(B[j] - m) for j, m in zip(J, E))
 col = [c + (f"{k} of 18",) for c, k in zip(col, (near, 18 - near))]
-rows = ("ratio in $[0.8,1.25]$", "mean relative deviation", "mean absolute deviation", "largest relative deviation", "mean signed deviation", "rank correlation", "closer to the measurement")
+rows = ("ratio in $[0.8,1.25]$", "mean absolute relative deviation", "mean absolute deviation", "largest absolute relative deviation", "mean signed deviation", "rank correlation", "closer to the measurement")
 (OUT / "table_summary.tex").write_text("\n".join(rf"{n} & {a} & {b} \\" for n, a, b in zip(rows, *col)) + "\n\\bottomrule\n")
 print(open(OUT / "table_summary.tex").read())
 
