@@ -2,7 +2,7 @@
 
 Code, frozen predictions, raw outputs and formal proofs for the paper
 
-> Gendo Kumoi, *Why Classifiers from Short Keys Work: Predicting Their Error Without Key Search*, 2026. (arXiv link to be added)
+> Gendo Kumoi, *Why Classifiers from Short Keys Work: Predicting Their Error Without Key Search*, 2026. [arXiv:2612.48763](https://arxiv.org/abs/2612.48763)
 
 A 57-character string can hold a digit classifier: every character, raised to ten powers in overflowing 64-bit integers, gives the ten weights of one feature. The paper predicts the error rate of the key with the smallest distortion without searching for it, and explains why such short keys work and what costs them accuracy.
 
