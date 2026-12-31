@@ -6,6 +6,8 @@ Code, frozen predictions, raw outputs and formal proofs for the paper
 
 A 57-character string can hold a digit classifier: every character, raised to ten powers in overflowing 64-bit integers, gives the ten weights of one feature. The paper predicts the error rate of the key with the smallest distortion without searching for it, and explains why such short keys work and what costs them accuracy.
 
+**Try it: [put your own name into a key](https://moiku.github.io/short-key-classifiers/)** (runs in the browser; source in `docs/`).
+
 ## Setup
 
 Python 3.13 with [uv](https://docs.astral.sh/uv/), and a C++ compiler (`c++`) for the key search. Developed on macOS (Apple silicon).
@@ -67,7 +69,7 @@ Keys, predictions, criteria and the scoring program were fixed before any test f
 - The 57 features, the overflowing powers and the published string are by [Miles Cranmer](https://x.com/MilesCranmer/status/2137236204248764563).
 - Splitting and ramping the curvature in the search follows an idea of the public programs ajanraj/mnist and [paul-tian/mnist-154](https://github.com/paul-tian/mnist-154). The implementation here is new.
 - "KMNIST Dataset" (created by CODH), adapted from "Kuzushiji Dataset" (created by NIJL and others), doi:10.20676/00000341, licensed under CC BY-SA 4.0.
-- MNIST, Fashion-MNIST and QMNIST: see the references of the paper. No images are included here.
+- MNIST, Fashion-MNIST and QMNIST: see the references of the paper. The page in `docs/` contains 60 MNIST images and the features of 20,000; no other images are included.
 - Claude (Anthropic) and Codex (OpenAI) assisted in writing the code and the proofs. The author checked all content and takes responsibility for it.
 
 ## License

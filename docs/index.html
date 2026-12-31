@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your name reads digits</title>
+<meta name="description" content="Type your name. In a few seconds your browser builds a 154-byte program around it that reads handwritten digits.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Your name can read handwritten digits">
+<meta property="og:description" content="Type your name. In a few seconds your browser builds a 154-byte program around it that reads handwritten digits.">
+<meta property="og:url" content="https://moiku.github.io/short-key-classifiers/">
+<meta property="og:image" content="https://moiku.github.io/short-key-classifiers/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--blue:#1537d1;--deep:#0b1a5e;--ink:#0c1026;--paper:#fff;--soft:#5a6180;--line:#d9deef;--coral:#ff5a3c;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Helvetica Neue",Helvetica,Arial,"Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,52px) max(5vw,16px)}
+.in{max-width:1120px;margin:auto}
+.blue{background:var(--blue);color:#fff}
+header{display:flex;justify-content:flex-end;gap:4px;margin-bottom:4px}
+header button{background:none;border:0;color:#fff;font:inherit;font-size:15px;padding:10px;min-height:44px;cursor:pointer;opacity:.75}
+header button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:5px}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+h2{font-size:clamp(24px,3vw,34px);line-height:1.15;letter-spacing:-.01em;margin:0 0 10px;text-wrap:balance}
+p{margin:0 0 14px;max-width:62ch}
+form{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 6px}
+input{flex:1 1 260px;font:600 22px/1.2 var(--mono);padding:12px 16px;border:0;border-radius:8px;min-height:56px;color:var(--ink);background:#fff}
+button.go,.act button,.act a{font:inherit;font-weight:600;line-height:1.2;border:0;border-radius:8px;padding:12px 22px;min-height:48px;cursor:pointer;background:var(--ink);color:#fff;text-decoration:none;display:inline-flex;align-items:center}
+button.go{min-height:56px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.try{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:16px}
+.try button{background:none;border:0;color:#fff;font:15px var(--mono);text-decoration:underline;text-underline-offset:4px;min-height:44px;padding:0;cursor:pointer}
+#say{min-height:1.6em;margin:0;font-size:16px}
+#board{display:grid;grid-template-columns:repeat(19,minmax(0,1fr));gap:clamp(2px,.45vw,5px);background:var(--deep);padding:clamp(8px,1.4vw,16px);border-radius:12px;margin:14px 0 20px;container-type:inline-size}
+#board i{position:relative;font:600 min(3.5cqw,34px)/1 var(--mono);font-style:normal;aspect-ratio:3/4;display:grid;place-items:center;background:var(--ink);color:#fff;border-radius:clamp(2px,.4vw,5px);white-space:pre}
+#board i::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:#0006}
+#board i.me{background:#fff;color:var(--blue)}
+@media(prefers-reduced-motion:no-preference){#board i.f{animation:f .16s linear}@keyframes f{0%{transform:scaleY(.15)}100%{transform:none}}}
+.score{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 28px;align-items:end}
+#acc{font-size:clamp(56px,10vw,112px);font-weight:700;line-height:.9;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+#bar{height:8px;background:#ffffff40;border-radius:4px;overflow:hidden;margin-top:8px}#bar b{display:block;height:100%;width:0;background:#fff}
+.score p{margin:0;font-size:16px}
+#wall{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:6px 4px;margin-top:20px}
+#wall div{text-align:center;font-size:15px;line-height:1.3;font-weight:700}
+#wall canvas{width:100%;display:block;border-radius:4px;background:#fff;image-rendering:pixelated}
+#wall .no{color:#0c1026;background:var(--coral);border-radius:4px}
+@media(max-width:560px){#board{grid-template-columns:repeat(12,minmax(0,1fr))}#board i{font-size:5.6cqw}#board i::after{display:none}}
+@media(max-width:760px){#wall{grid-template-columns:repeat(10,minmax(0,1fr))}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px 56px;align-items:center}
+#pad{width:100%;max-width:340px;aspect-ratio:1;border:2px solid var(--ink);border-radius:12px;touch-action:none;cursor:crosshair;display:block;background:#fff}
+.draw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+#ans{font-size:clamp(90px,15vw,170px);font-weight:700;line-height:1;color:var(--blue);min-width:.7em;text-align:center}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.act .q{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+pre{overflow-x:auto;background:var(--ink);color:#fff;border-radius:10px;padding:18px;font:15px/1.6 var(--mono);margin:0}
+pre mark{background:#fff;color:var(--blue)}
+.tint{background:#eef1fd}
+svg{display:block;width:100%;height:300px;overflow:visible}svg text{font-size:14px;fill:var(--soft)}
+a{color:var(--blue)}.small{font-size:15px;color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+<section class="band blue"><div class="in">
+  <header><button id="en" type="button">English</button><button id="ja" type="button">日本語</button></header>
+  <h1 data-t="h1"></h1>
+  <p data-t="lead"></p>
+  <form id="form"><input id="phrase" maxlength="32" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="go" id="go" type="submit" disabled></button></form>
+  <div class="try" id="try"></div>
+  <p id="say" role="status"></p>
+  <div id="board" role="img"></div>
+  <div class="score"><div id="acc">–</div><div><p data-t="accnote"></p><div id="bar"><b></b></div></div></div>
+  <div id="wall" aria-hidden="true"></div>
+</div></section>
+
+<section class="band"><div class="in two">
+  <div class="draw"><canvas id="pad" width="280" height="280"></canvas><div id="ans" role="status">?</div></div>
+  <div><h2 data-t="h2draw"></h2><p data-t="draw"></p><div class="act"><button id="clear" class="q" type="button"></button></div></div>
+</div></section>
+
+<section class="band tint"><div class="in">
+  <h2 data-t="h2code"></h2><p data-t="code"></p>
+  <pre id="code"></pre>
+  <div class="act"><button id="post" type="button"></button><button id="save" class="q" type="button"></button><button id="copy" class="q" type="button"></button><button id="link" class="q" type="button"></button></div>
+  <p class="small" data-t="private"></p>
+</div></section>
+
+<section class="band"><div class="in two">
+  <div><h2 data-t="h2why"></h2><p data-t="why"></p><p id="bits"></p><p><a href="https://arxiv.org/abs/2612.48763" data-t="paper"></a></p></div>
+  <div><svg id="plot" role="img"></svg><p class="small" data-t="plot"></p></div>
+</div></section>
+<footer class="band blue"><div class="in"><p data-t="credit" style="margin:0;font-size:16px"></p></div></footer>
+</main>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
